@@ -43,24 +43,6 @@ export default function Home() {
         <p className="mt-8 text-sm text-slate-400 dark:text-slate-500">
           Cases are randomly selected from a pool of 100+ landmark decisions
         </p>
-
-        <footer className="mt-12 border-t border-slate-200 pt-6 dark:border-slate-700">
-          <p className="text-sm text-slate-400 dark:text-slate-500">
-            © 2025 Adam Fletcher
-          </p>
-          <p className="mt-2 text-sm text-slate-400 dark:text-slate-500">
-            Got feedback?{" "}
-            <a
-              href="https://twitter.com/WriteAheadLog"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 hover:text-blue-600 dark:text-blue-400 dark:hover:text-blue-300"
-            >
-              @WriteAheadLog
-            </a>{" "}
-            on Twitter
-          </p>
-        </footer>
       </main>
     </div>
   );
