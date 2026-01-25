@@ -1,12 +1,17 @@
 "use client";
 
-import { useState, useMemo, useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { Suspense, useState, useMemo, useEffect } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Case, Answer, QuizResults } from "@/lib/types";
-import { calculateResults } from "@/lib/quiz";
+import { calculateResults, restoreCasesFromIds } from "@/lib/quiz";
+import { decodeAnswers } from "@/lib/sharing";
+import casesData from "@/data/cases.json";
 import AmendmentChart from "@/components/AmendmentChart";
 import CaseBreakdown from "@/components/CaseBreakdown";
+import ShareButtons from "@/components/ShareButtons";
+
+const allCases = casesData as Case[];
 
 interface StoredResults {
   cases: Case[];
@@ -26,10 +31,39 @@ function getStoredResults(): StoredResults | null {
   }
 }
 
-export default function ResultsPage() {
+function getResultsFromUrl(encodedParam: string | null): StoredResults | null {
+  if (!encodedParam) return null;
+
+  const answers = decodeAnswers(encodedParam, allCases);
+  if (!answers || answers.length === 0) return null;
+
+  // Restore cases from the answers
+  const caseIds = answers.map((a) => a.caseId);
+  const cases = restoreCasesFromIds(caseIds, allCases);
+  if (!cases) return null;
+
+  return { cases, answers };
+}
+
+function ResultsContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [showBreakdown, setShowBreakdown] = useState(false);
-  const [storedData] = useState<StoredResults | null>(getStoredResults);
+
+  // Try to get results from URL first, then from session storage
+  const [{ storedData, isFromUrl }] = useState<{
+    storedData: StoredResults | null;
+    isFromUrl: boolean;
+  }>(() => {
+    const urlParam = searchParams.get("r");
+    if (urlParam) {
+      const urlResults = getResultsFromUrl(urlParam);
+      if (urlResults) {
+        return { storedData: urlResults, isFromUrl: true };
+      }
+    }
+    return { storedData: getStoredResults(), isFromUrl: false };
+  });
 
   useEffect(() => {
     if (!storedData) {
@@ -42,7 +76,7 @@ export default function ResultsPage() {
     return calculateResults(storedData.cases, storedData.answers);
   }, [storedData]);
 
-  if (!results) {
+  if (!results || !storedData) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50 dark:bg-slate-900">
         <div className="text-lg text-slate-600 dark:text-slate-400">
@@ -66,11 +100,12 @@ export default function ResultsPage() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8 text-center">
           <h1 className="mb-4 text-3xl font-bold text-slate-900 dark:text-white sm:text-4xl">
-            Your Results
+            {isFromUrl ? "Shared Results" : "Your Results"}
           </h1>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            Here&apos;s how your judicial philosophy compares to the Supreme
-            Court
+            {isFromUrl
+              ? "See how this person's judicial philosophy compares to the Supreme Court"
+              : "Here's how your judicial philosophy compares to the Supreme Court"}
           </p>
         </div>
 
@@ -104,14 +139,24 @@ export default function ResultsPage() {
           </div>
         </div>
 
+        {/* Share Buttons */}
+        <div className="mb-8">
+          <ShareButtons
+            answers={storedData.answers}
+            agreementPercent={results.overallAgreement}
+            expandCount={totalExpand}
+            limitCount={totalLimit}
+          />
+        </div>
+
         {/* Amendment Breakdown */}
         <div className="mb-8">
           <h2 className="mb-4 text-xl font-semibold text-slate-900 dark:text-white">
             Amendment Breakdown
           </h2>
           <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">
-            For each constitutional amendment, see how often you sided with
-            expanding or limiting rights, and how often you agreed with the
+            For each constitutional amendment, see how often {isFromUrl ? "they" : "you"} sided with
+            expanding or limiting rights, and how often {isFromUrl ? "they" : "you"} agreed with the
             actual Court decisions.
           </p>
           <AmendmentChart amendments={results.amendments} />
@@ -136,7 +181,7 @@ export default function ResultsPage() {
             href="/quiz"
             className="rounded-lg bg-blue-600 px-8 py-3 text-center font-medium text-white transition-colors hover:bg-blue-700"
           >
-            Take Quiz Again
+            {isFromUrl ? "Take the Quiz Yourself" : "Take Quiz Again"}
           </Link>
           <Link
             href="/"
@@ -153,5 +198,23 @@ export default function ResultsPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+function LoadingFallback() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-slate-50 dark:bg-slate-900">
+      <div className="text-lg text-slate-600 dark:text-slate-400">
+        Loading results...
+      </div>
+    </div>
+  );
+}
+
+export default function ResultsPage() {
+  return (
+    <Suspense fallback={<LoadingFallback />}>
+      <ResultsContent />
+    </Suspense>
   );
 }
