@@ -1,0 +1,954 @@
+[
+  {
+    "id": "brown-v-board",
+    "name": "Brown v. Board of Education",
+    "year": 1954,
+    "summary": "African American students were denied admission to public schools attended by white children under laws requiring or permitting segregation by race. The question was whether segregated public schools violated the Equal Protection Clause.",
+    "petitioner": {
+      "name": "Oliver Brown et al.",
+      "argument": "Segregated schools are inherently unequal and violate the 14th Amendment's guarantee of equal protection. Separating children solely based on race generates feelings of inferiority and damages their educational development."
+    },
+    "respondent": {
+      "name": "Board of Education of Topeka",
+      "argument": "States have the authority to manage their own educational systems. Separate facilities can be equal if they provide the same quality of education, and this arrangement has been upheld by previous courts."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "miranda-v-arizona",
+    "name": "Miranda v. Arizona",
+    "year": 1966,
+    "summary": "Ernesto Miranda was arrested and confessed to crimes during police interrogation without being informed of his right to an attorney or his right against self-incrimination.",
+    "petitioner": {
+      "name": "Ernesto Miranda",
+      "argument": "The confession should be inadmissible because the police failed to inform the suspect of his constitutional rights before questioning. Without this protection, the right against self-incrimination becomes meaningless."
+    },
+    "respondent": {
+      "name": "State of Arizona",
+      "argument": "The confession was voluntary and no coercion was used. Requiring police to inform suspects of all their rights would hamper legitimate law enforcement and let guilty people go free."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5", "6"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "nyt-v-sullivan",
+    "name": "New York Times v. Sullivan",
+    "year": 1964,
+    "summary": "A Montgomery, Alabama official sued The New York Times for libel over an advertisement that contained some factual inaccuracies about police actions during civil rights protests.",
+    "petitioner": {
+      "name": "New York Times",
+      "argument": "The First Amendment protects the press from libel suits by public officials unless there is proof of 'actual malice' - knowing the statement was false or recklessly disregarding the truth. Free debate on public issues requires this protection."
+    },
+    "respondent": {
+      "name": "L.B. Sullivan",
+      "argument": "The newspaper published false statements that damaged an official's reputation. State libel laws should apply normally, and the press should be held accountable for publishing falsehoods about public officials."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "tinker-v-des-moines",
+    "name": "Tinker v. Des Moines",
+    "year": 1969,
+    "summary": "Public school students were suspended for wearing black armbands to protest the Vietnam War. The school had created a policy specifically banning this form of protest.",
+    "petitioner": {
+      "name": "John and Mary Beth Tinker",
+      "argument": "Students don't shed their constitutional rights at the schoolhouse gate. Wearing armbands is symbolic speech protected by the First Amendment, and schools cannot suppress it without evidence of substantial disruption."
+    },
+    "respondent": {
+      "name": "Des Moines School District",
+      "argument": "Schools need authority to maintain discipline and prevent disruptions. Administrators should be able to prohibit conduct that could potentially cause disturbances or distract from the educational mission."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "roe-v-wade",
+    "name": "Roe v. Wade",
+    "year": 1973,
+    "summary": "A Texas law criminalized abortion except to save the mother's life. A pregnant woman challenged the law, arguing it violated her constitutional rights.",
+    "petitioner": {
+      "name": "Jane Roe (Norma McCorvey)",
+      "argument": "The Constitution protects a right to privacy that includes a woman's decision to terminate a pregnancy. The state cannot impose criminal penalties for a deeply personal medical decision in the early stages of pregnancy."
+    },
+    "respondent": {
+      "name": "Henry Wade, District Attorney",
+      "argument": "States have a legitimate interest in protecting potential life and regulating the medical profession. The Constitution does not explicitly mention abortion, so this should be left to state legislatures to decide."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "gideon-v-wainwright",
+    "name": "Gideon v. Wainwright",
+    "year": 1963,
+    "summary": "Clarence Gideon was charged with a felony in Florida but could not afford a lawyer. The court refused to appoint one for him, and he was convicted after representing himself.",
+    "petitioner": {
+      "name": "Clarence Earl Gideon",
+      "argument": "The Sixth Amendment right to counsel is fundamental and should apply to state courts through the 14th Amendment. A fair trial is impossible when a poor defendant must face prosecution without legal help."
+    },
+    "respondent": {
+      "name": "Louie Wainwright, Florida Corrections Director",
+      "argument": "States should decide for themselves when to provide counsel. Requiring lawyers in all felony cases would be expensive and burdensome, and many defendants can adequately represent themselves."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["6", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "mapp-v-ohio",
+    "name": "Mapp v. Ohio",
+    "year": 1961,
+    "summary": "Police searched Dollree Mapp's home without a valid warrant and found obscene materials. She was convicted based on this evidence.",
+    "petitioner": {
+      "name": "Dollree Mapp",
+      "argument": "Evidence obtained through an illegal search violates the Fourth Amendment and should not be admissible in state courts. Without this exclusionary rule, the constitutional protection against unreasonable searches is meaningless."
+    },
+    "respondent": {
+      "name": "State of Ohio",
+      "argument": "The exclusionary rule should not apply to states. Even if the search was improper, relevant evidence of a crime should still be usable. Other remedies exist for police misconduct."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "loving-v-virginia",
+    "name": "Loving v. Virginia",
+    "year": 1967,
+    "summary": "An interracial couple was convicted under Virginia's law prohibiting marriages between white and non-white persons. They were sentenced to prison but given the option to leave the state.",
+    "petitioner": {
+      "name": "Richard and Mildred Loving",
+      "argument": "Laws banning interracial marriage violate the Equal Protection and Due Process Clauses. Marriage is a fundamental right, and the state cannot restrict it based solely on racial classifications."
+    },
+    "respondent": {
+      "name": "Commonwealth of Virginia",
+      "argument": "Marriage regulation is a state matter. These laws apply equally to both races and serve legitimate purposes of preventing racial mixing that the state has historically regulated."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "terry-v-ohio",
+    "name": "Terry v. Ohio",
+    "year": 1968,
+    "summary": "A police officer observed men who appeared to be casing a store for robbery. He stopped and frisked them, finding weapons. The question was whether this brief detention and search was constitutional.",
+    "petitioner": {
+      "name": "John Terry",
+      "argument": "The Fourth Amendment requires probable cause before any search or seizure. Allowing police to stop and search people based on less than probable cause opens the door to harassment and arbitrary police conduct."
+    },
+    "respondent": {
+      "name": "State of Ohio",
+      "argument": "Police officers need the ability to briefly stop and frisk suspicious persons for weapons to protect themselves and the public. Reasonable suspicion should be sufficient for such limited intrusions."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "citizens-united-v-fec",
+    "name": "Citizens United v. FEC",
+    "year": 2010,
+    "summary": "A nonprofit corporation wanted to air a film critical of a political candidate close to an election. Federal law prohibited corporations from funding such communications.",
+    "petitioner": {
+      "name": "Citizens United",
+      "argument": "The First Amendment protects political speech regardless of the speaker's corporate status. Restricting corporations from spending money on political communications is censorship of political speech."
+    },
+    "respondent": {
+      "name": "Federal Election Commission",
+      "argument": "Congress can regulate corporate political spending to prevent corruption and the appearance of corruption. Corporations are not people and don't have the same constitutional rights as individuals."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "obergefell-v-hodges",
+    "name": "Obergefell v. Hodges",
+    "year": 2015,
+    "summary": "Same-sex couples in several states challenged laws defining marriage as between a man and a woman, arguing these laws denied them equal treatment.",
+    "petitioner": {
+      "name": "James Obergefell et al.",
+      "argument": "The right to marry is a fundamental liberty protected by the 14th Amendment. Denying same-sex couples this right violates both due process and equal protection, causing real harm to these families."
+    },
+    "respondent": {
+      "name": "Richard Hodges, Ohio Health Director",
+      "argument": "Marriage has traditionally been defined as between a man and a woman. States should be allowed to maintain this definition through the democratic process rather than having courts redefine marriage."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "texas-v-johnson",
+    "name": "Texas v. Johnson",
+    "year": 1989,
+    "summary": "Gregory Johnson burned an American flag at a political protest outside the Republican National Convention. He was convicted under Texas law prohibiting flag desecration.",
+    "petitioner": {
+      "name": "State of Texas",
+      "argument": "The government can prohibit flag burning to preserve the flag as a symbol of national unity. This conduct is not protected speech because it threatens to disturb the peace."
+    },
+    "respondent": {
+      "name": "Gregory Lee Johnson",
+      "argument": "Flag burning is symbolic political speech protected by the First Amendment. The government cannot prohibit expression simply because society finds it offensive or disagreeable."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "dc-v-heller",
+    "name": "District of Columbia v. Heller",
+    "year": 2008,
+    "summary": "Washington D.C. effectively banned handgun possession and required all firearms in the home to be kept unloaded and disassembled or bound by a trigger lock.",
+    "petitioner": {
+      "name": "District of Columbia",
+      "argument": "The Second Amendment protects only a collective right related to militia service, not an individual right. Cities should be able to regulate dangerous weapons to protect public safety."
+    },
+    "respondent": {
+      "name": "Dick Heller",
+      "argument": "The Second Amendment protects an individual's right to possess firearms for self-defense in the home. This law makes it impossible for law-abiding citizens to defend themselves."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["2"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "kelo-v-new-london",
+    "name": "Kelo v. City of New London",
+    "year": 2005,
+    "summary": "The city sought to use eminent domain to take private homes and transfer the land to a private developer for economic development purposes.",
+    "petitioner": {
+      "name": "Susette Kelo",
+      "argument": "The Fifth Amendment only allows taking private property for 'public use.' Transferring property to another private party for economic development is not a legitimate public use."
+    },
+    "respondent": {
+      "name": "City of New London",
+      "argument": "Economic development that creates jobs and increases tax revenue serves a public purpose. Courts should defer to local governments' judgments about what constitutes public use."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "engel-v-vitale",
+    "name": "Engel v. Vitale",
+    "year": 1962,
+    "summary": "New York public schools required students to recite a state-composed prayer at the start of each school day. Parents challenged this practice as a violation of religious freedom.",
+    "petitioner": {
+      "name": "Steven Engel et al.",
+      "argument": "Government-sponsored prayer in public schools violates the Establishment Clause. Even a non-denominational prayer composed by the state is an unconstitutional government endorsement of religion."
+    },
+    "respondent": {
+      "name": "William Vitale, School Board President",
+      "argument": "The prayer is voluntary and non-denominational. Acknowledging God reflects American traditions and does not establish any particular religion. Students can opt out."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "furman-v-georgia",
+    "name": "Furman v. Georgia",
+    "year": 1972,
+    "summary": "Three defendants received death sentences under state laws that gave juries complete discretion in imposing capital punishment without any guiding standards.",
+    "petitioner": {
+      "name": "William Furman et al.",
+      "argument": "The arbitrary and discriminatory application of the death penalty constitutes cruel and unusual punishment. When juries have unlimited discretion, the penalty is imposed capriciously and often with racial bias."
+    },
+    "respondent": {
+      "name": "State of Georgia",
+      "argument": "The death penalty has been used throughout American history and is not inherently cruel. Jury discretion ensures that individual circumstances can be considered in each case."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "gregg-v-georgia",
+    "name": "Gregg v. Georgia",
+    "year": 1976,
+    "summary": "After Furman, Georgia enacted new death penalty procedures with guided jury discretion and automatic appellate review. A convicted murderer challenged this revised system.",
+    "petitioner": {
+      "name": "Troy Gregg",
+      "argument": "The death penalty is inherently cruel and unusual punishment regardless of the procedures used. Society has evolved beyond such barbaric punishments."
+    },
+    "respondent": {
+      "name": "State of Georgia",
+      "argument": "With proper procedural safeguards to guide jury discretion, the death penalty can be constitutionally applied. Capital punishment serves legitimate purposes of deterrence and retribution."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["8"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "korematsu-v-us",
+    "name": "Korematsu v. United States",
+    "year": 1944,
+    "summary": "During World War II, the government ordered Japanese Americans to leave designated military areas on the West Coast. Fred Korematsu, an American citizen, defied the order.",
+    "petitioner": {
+      "name": "Fred Korematsu",
+      "argument": "Forcing American citizens into internment camps solely because of their ancestry violates the Constitution. Race-based restrictions are inherently suspect and cannot be justified by wartime fears."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "In times of war, military necessity justifies measures that would not be acceptable in peacetime. The government cannot risk espionage or sabotage when national security is at stake."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5", "14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "brandenburg-v-ohio",
+    "name": "Brandenburg v. Ohio",
+    "year": 1969,
+    "summary": "A Ku Klux Klan leader was convicted under an Ohio law for advocating violence at a rally. He gave a speech suggesting revenge might be taken against the government.",
+    "petitioner": {
+      "name": "Clarence Brandenburg",
+      "argument": "The First Amendment protects even offensive political speech. The government can only punish speech that is directed to inciting imminent lawless action and is likely to produce such action."
+    },
+    "respondent": {
+      "name": "State of Ohio",
+      "argument": "States can punish speech that advocates for violence or lawlessness. Such speech has no value and threatens public order and safety."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "buckley-v-valeo",
+    "name": "Buckley v. Valeo",
+    "year": 1976,
+    "summary": "Congress passed campaign finance laws limiting contributions to candidates and expenditures by campaigns. Various parties challenged these restrictions.",
+    "petitioner": {
+      "name": "James Buckley et al.",
+      "argument": "Spending money is a form of political speech protected by the First Amendment. Limits on campaign expenditures restrict the quantity and diversity of political discourse."
+    },
+    "respondent": {
+      "name": "Francis Valeo, Secretary of the Senate",
+      "argument": "Congress can regulate campaign finance to prevent corruption and ensure electoral integrity. Large expenditures create the appearance of improper influence."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "new-jersey-v-tlo",
+    "name": "New Jersey v. T.L.O.",
+    "year": 1985,
+    "summary": "A high school student's purse was searched by a school official after she was caught smoking. The search revealed drug paraphernalia and evidence of dealing.",
+    "petitioner": {
+      "name": "State of New Jersey",
+      "argument": "Schools need flexibility to maintain order and safety. School officials should be able to search students based on reasonable suspicion rather than the higher standard of probable cause."
+    },
+    "respondent": {
+      "name": "T.L.O. (minor student)",
+      "argument": "Students have Fourth Amendment rights that schools must respect. Without requiring probable cause, schools could conduct arbitrary searches that violate students' privacy and dignity."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "hazelwood-v-kuhlmeier",
+    "name": "Hazelwood v. Kuhlmeier",
+    "year": 1988,
+    "summary": "A high school principal deleted two pages from the school newspaper because he objected to articles about student pregnancy and divorce. Student journalists sued.",
+    "petitioner": {
+      "name": "Hazelwood School District",
+      "argument": "School-sponsored publications are part of the curriculum and schools can exercise editorial control. The principal had legitimate concerns about privacy and age-appropriateness."
+    },
+    "respondent": {
+      "name": "Cathy Kuhlmeier et al.",
+      "argument": "Student journalists have First Amendment rights. Censoring the newspaper based on the viewpoint of the articles violates free press protections."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "reed-v-reed",
+    "name": "Reed v. Reed",
+    "year": 1971,
+    "summary": "Idaho law automatically preferred males over females when appointing administrators for estates. A mother challenged this when her deceased son's father was chosen over her.",
+    "petitioner": {
+      "name": "Sally Reed",
+      "argument": "Laws that arbitrarily prefer one sex over another violate the Equal Protection Clause. There is no rational basis for assuming men are more qualified to administer estates."
+    },
+    "respondent": {
+      "name": "Cecil Reed",
+      "argument": "The law serves administrative convenience by eliminating the need for hearings in each case. States have broad discretion in making such classifications."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "griswold-v-connecticut",
+    "name": "Griswold v. Connecticut",
+    "year": 1965,
+    "summary": "Connecticut law prohibited the use of contraceptives, even by married couples. The executive director of Planned Parenthood was convicted for providing contraceptive information.",
+    "petitioner": {
+      "name": "Estelle Griswold",
+      "argument": "The Constitution protects a right to privacy in marital relations. The government cannot intrude into the bedroom and dictate whether married couples may use contraception."
+    },
+    "respondent": {
+      "name": "State of Connecticut",
+      "argument": "The Constitution does not mention privacy. States have the authority to regulate public morals, and this law represents the democratic will of Connecticut's citizens."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "united-states-v-nixon",
+    "name": "United States v. Nixon",
+    "year": 1974,
+    "summary": "During the Watergate investigation, prosecutors subpoenaed tape recordings of White House conversations. President Nixon refused, claiming executive privilege.",
+    "petitioner": {
+      "name": "United States (Special Prosecutor)",
+      "argument": "The rule of law requires that evidence needed for criminal prosecution be produced. No person, including the President, is above the law."
+    },
+    "respondent": {
+      "name": "Richard Nixon, President",
+      "argument": "The President has executive privilege to keep confidential communications private. This is essential for candid advice from advisors and the functioning of the executive branch."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "atkins-v-virginia",
+    "name": "Atkins v. Virginia",
+    "year": 2002,
+    "summary": "Daryl Atkins, who had an IQ of 59, was sentenced to death for murder. The question was whether executing intellectually disabled persons violates the Constitution.",
+    "petitioner": {
+      "name": "Daryl Atkins",
+      "argument": "Executing the intellectually disabled is cruel and unusual punishment. They have diminished capacity to understand their actions and the consequences, making such punishment disproportionate."
+    },
+    "respondent": {
+      "name": "Commonwealth of Virginia",
+      "argument": "The jury considered all mitigating factors including mental capacity. States should decide whether intellectual disability bars the death penalty rather than having courts impose a categorical rule."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "roper-v-simmons",
+    "name": "Roper v. Simmons",
+    "year": 2005,
+    "summary": "Christopher Simmons committed murder at age 17 and was sentenced to death. The question was whether the Constitution prohibits executing those who were juveniles when they committed their crimes.",
+    "petitioner": {
+      "name": "Donald Roper, Superintendent",
+      "argument": "The death penalty for juveniles is supported by American tradition. States should be allowed to make their own decisions about appropriate punishments for the most serious crimes."
+    },
+    "respondent": {
+      "name": "Christopher Simmons",
+      "argument": "Juveniles are less mature and responsible than adults, making them less culpable. Executing minors violates evolving standards of decency and is cruel and unusual punishment."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "lemon-v-kurtzman",
+    "name": "Lemon v. Kurtzman",
+    "year": 1971,
+    "summary": "Pennsylvania and Rhode Island provided state funding to religious schools for teacher salaries and educational materials. Taxpayers challenged these programs.",
+    "petitioner": {
+      "name": "Alton Lemon et al.",
+      "argument": "Providing state money to religious schools violates the Establishment Clause. This entangles government with religion and effectively taxes citizens to support religious education."
+    },
+    "respondent": {
+      "name": "David Kurtzman, Superintendent",
+      "argument": "The funding goes only to secular educational purposes, not religious instruction. Denying this aid discriminates against children simply because they attend religious schools."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "dred-scott-v-sandford",
+    "name": "Dred Scott v. Sandford",
+    "year": 1857,
+    "summary": "Dred Scott, an enslaved person, sued for his freedom after living in free territories with his owner. The question was whether he had standing to sue as a citizen.",
+    "petitioner": {
+      "name": "Dred Scott",
+      "argument": "Having resided in free territory, Scott became free and is entitled to sue in federal court. The Constitution does not explicitly exclude African Americans from citizenship."
+    },
+    "respondent": {
+      "name": "John Sandford (Scott's owner's estate)",
+      "argument": "African Americans, whether enslaved or free, are not citizens and cannot sue in federal court. Property rights in enslaved persons are protected by the Constitution."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "plessy-v-ferguson",
+    "name": "Plessy v. Ferguson",
+    "year": 1896,
+    "summary": "Louisiana law required separate railway cars for Black and white passengers. Homer Plessy, who was one-eighth Black, was arrested for sitting in a whites-only car.",
+    "petitioner": {
+      "name": "Homer Plessy",
+      "argument": "Forced separation based on race brands Black citizens as inferior and violates the 13th and 14th Amendments. Separate facilities can never be truly equal."
+    },
+    "respondent": {
+      "name": "Judge John Ferguson",
+      "argument": "Separation of the races does not imply inferiority. States can exercise police power to promote public peace and order through reasonable regulations."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["13", "14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "schenck-v-us",
+    "name": "Schenck v. United States",
+    "year": 1919,
+    "summary": "Charles Schenck distributed leaflets urging men to resist the military draft during World War I. He was convicted under the Espionage Act.",
+    "petitioner": {
+      "name": "Charles Schenck",
+      "argument": "The leaflets were political speech protected by the First Amendment. Citizens have the right to criticize government policy and advocate for peaceful change."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Speech that creates a clear and present danger of interfering with military recruitment during wartime is not protected. The draft is essential to national survival."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "employment-division-v-smith",
+    "name": "Employment Division v. Smith",
+    "year": 1990,
+    "summary": "Two Native Americans were fired and denied unemployment benefits for using peyote, a controlled substance, during religious ceremonies.",
+    "petitioner": {
+      "name": "Oregon Employment Division",
+      "argument": "States can enforce neutral, generally applicable laws even if they incidentally burden religious practice. The drug laws apply to everyone regardless of religious belief."
+    },
+    "respondent": {
+      "name": "Alfred Smith",
+      "argument": "The Free Exercise Clause requires the government to accommodate sincere religious practices. Using peyote in ceremonies is central to Native American religious tradition."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "masterpiece-cakeshop-v-colorado",
+    "name": "Masterpiece Cakeshop v. Colorado",
+    "year": 2018,
+    "summary": "A baker refused to create a wedding cake for a same-sex couple, citing his religious beliefs. Colorado's civil rights commission ruled against him.",
+    "petitioner": {
+      "name": "Jack Phillips, Masterpiece Cakeshop",
+      "argument": "Compelling an artist to create expression that violates his religious beliefs infringes on both free speech and free exercise of religion."
+    },
+    "respondent": {
+      "name": "Colorado Civil Rights Commission",
+      "argument": "Public businesses cannot discriminate based on sexual orientation. The state has a compelling interest in ensuring equal access to goods and services."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "shelby-county-v-holder",
+    "name": "Shelby County v. Holder",
+    "year": 2013,
+    "summary": "Section 5 of the Voting Rights Act required certain states with histories of discrimination to get federal approval before changing voting procedures. A county challenged this requirement.",
+    "petitioner": {
+      "name": "Shelby County, Alabama",
+      "argument": "The coverage formula is outdated and based on decades-old discrimination. Requiring some states to get federal permission while others don't violates principles of equal state sovereignty."
+    },
+    "respondent": {
+      "name": "Eric Holder, Attorney General",
+      "argument": "Congress reauthorized the Act based on extensive evidence of continuing discrimination. Federal oversight remains necessary to protect minority voting rights."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14", "15"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "carpenter-v-us",
+    "name": "Carpenter v. United States",
+    "year": 2018,
+    "summary": "The FBI obtained 127 days of cell-site location information from wireless carriers without a warrant to track a robbery suspect's movements.",
+    "petitioner": {
+      "name": "Timothy Carpenter",
+      "argument": "Accessing historical location data from cell phones constitutes a search requiring a warrant. This detailed record of a person's movements reveals intimate details of their life."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Cell-site records are business records held by third-party companies. Under established doctrine, people have no reasonable expectation of privacy in information shared with others."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "riley-v-california",
+    "name": "Riley v. California",
+    "year": 2014,
+    "summary": "Police searched a cell phone without a warrant during an arrest and found evidence linking the arrestee to a gang shooting.",
+    "petitioner": {
+      "name": "David Riley",
+      "argument": "Cell phones contain vast amounts of personal information unlike anything traditionally found on a person. Searching them without a warrant violates the Fourth Amendment."
+    },
+    "respondent": {
+      "name": "State of California",
+      "argument": "Searches incident to arrest have always allowed officers to examine items found on an arrestee. Cell phones should be treated like any other personal item."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "snyder-v-phelps",
+    "name": "Snyder v. Phelps",
+    "year": 2011,
+    "summary": "Members of Westboro Baptist Church picketed near a soldier's funeral with signs containing offensive messages. The soldier's father sued for intentional infliction of emotional distress.",
+    "petitioner": {
+      "name": "Albert Snyder",
+      "argument": "The picketers intentionally caused severe emotional distress to a grieving family. This targeted harassment goes beyond protected speech and should result in civil liability."
+    },
+    "respondent": {
+      "name": "Fred Phelps, Westboro Baptist Church",
+      "argument": "The picket addressed matters of public concern on public property. The First Amendment protects even deeply offensive speech on public issues."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "mcdonald-v-chicago",
+    "name": "McDonald v. Chicago",
+    "year": 2010,
+    "summary": "Chicago banned handgun possession. After the Heller decision established an individual right to bear arms against federal restrictions, the question was whether this applied to states.",
+    "petitioner": {
+      "name": "Otis McDonald",
+      "argument": "The Second Amendment right recognized in Heller is a fundamental right that applies to state and local governments through the 14th Amendment."
+    },
+    "respondent": {
+      "name": "City of Chicago",
+      "argument": "The Second Amendment was intended only to limit the federal government. States and cities should be free to address gun violence through reasonable regulations."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "baze-v-rees",
+    "name": "Baze v. Rees",
+    "year": 2008,
+    "summary": "Death row inmates challenged Kentucky's lethal injection protocol, arguing that the specific drugs and procedures used created an unacceptable risk of pain.",
+    "petitioner": {
+      "name": "Ralph Baze",
+      "argument": "The three-drug protocol risks causing excruciating pain if administered improperly. The state should use more humane methods that are readily available."
+    },
+    "respondent": {
+      "name": "John Rees, Kentucky Commissioner of Corrections",
+      "argument": "The protocol is the most widely used method and has been carefully developed. Some risk of pain does not make a method cruel and unusual."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["8"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "miller-v-alabama",
+    "name": "Miller v. Alabama",
+    "year": 2012,
+    "summary": "Two 14-year-olds were convicted of murder and sentenced to mandatory life imprisonment without the possibility of parole under state laws.",
+    "petitioner": {
+      "name": "Evan Miller",
+      "argument": "Mandatory life without parole for juveniles is cruel and unusual punishment. Children are different from adults and deserve individualized sentencing that considers their capacity for change."
+    },
+    "respondent": {
+      "name": "State of Alabama",
+      "argument": "States can determine appropriate punishments for the most serious crimes. Some juvenile offenders commit acts so heinous that they deserve the harshest available penalty."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "morse-v-frederick",
+    "name": "Morse v. Frederick",
+    "year": 2007,
+    "summary": "A student displayed a banner reading 'Bong Hits 4 Jesus' at a school-supervised event. The principal confiscated the banner and suspended the student.",
+    "petitioner": {
+      "name": "Deborah Morse, Principal",
+      "argument": "Schools can prohibit student speech that reasonably appears to promote illegal drug use. The school's anti-drug message would be undermined by allowing this display."
+    },
+    "respondent": {
+      "name": "Joseph Frederick",
+      "argument": "The banner was meaningless and humorous, not actual drug advocacy. Schools cannot punish students for ambiguous speech that doesn't disrupt school activities."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "bush-v-gore",
+    "name": "Bush v. Gore",
+    "year": 2000,
+    "summary": "The Florida Supreme Court ordered manual recounts of presidential ballots using varying standards in different counties. The Bush campaign challenged this process.",
+    "petitioner": {
+      "name": "George W. Bush",
+      "argument": "Using different standards for counting votes in different counties violates equal protection. The lack of uniform standards treats voters unequally."
+    },
+    "respondent": {
+      "name": "Al Gore",
+      "argument": "Florida courts should be allowed to ensure every legal vote is counted. Federal courts should not interfere with state election procedures."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "gonzales-v-raich",
+    "name": "Gonzales v. Raich",
+    "year": 2005,
+    "summary": "California allowed medical marijuana, but federal agents seized plants from patients growing cannabis for personal medical use with doctor approval.",
+    "petitioner": {
+      "name": "Alberto Gonzales, Attorney General",
+      "argument": "Congress has power under the Commerce Clause to regulate marijuana nationwide, including homegrown medical cannabis. Local cultivation affects the interstate drug market."
+    },
+    "respondent": {
+      "name": "Angel Raich",
+      "argument": "Growing marijuana for personal medical use has no connection to interstate commerce. The federal government is overreaching into matters states should control."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["10"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "lawrence-v-texas",
+    "name": "Lawrence v. Texas",
+    "year": 2003,
+    "summary": "Texas police arrested two men for engaging in consensual sexual conduct in a private home under a state law criminalizing same-sex intimacy.",
+    "petitioner": {
+      "name": "John Lawrence",
+      "argument": "Adults have a liberty interest in their private consensual intimate conduct. The government cannot criminalize private behavior between consenting adults based on moral disapproval."
+    },
+    "respondent": {
+      "name": "State of Texas",
+      "argument": "States have traditionally had the power to regulate morality. The law reflects the moral choices of Texas citizens made through democratic processes."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "united-states-v-windsor",
+    "name": "United States v. Windsor",
+    "year": 2013,
+    "summary": "The federal Defense of Marriage Act defined marriage as between a man and woman, denying federal benefits to legally married same-sex couples.",
+    "petitioner": {
+      "name": "United States",
+      "argument": "Congress has authority to define marriage for federal purposes. The federal government need not recognize every marriage that states recognize."
+    },
+    "respondent": {
+      "name": "Edith Windsor",
+      "argument": "DOMA singles out same-sex couples for unequal treatment under federal law. It demeans couples whose marriages are lawful under state law and violates equal protection."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "mcculloch-v-maryland",
+    "name": "McCulloch v. Maryland",
+    "year": 1819,
+    "summary": "Maryland taxed the Bank of the United States, a federally chartered bank. The bank's cashier refused to pay the tax, leading to a challenge of federal power.",
+    "petitioner": {
+      "name": "James McCulloch (Bank of the United States)",
+      "argument": "Congress has implied powers to carry out its constitutional duties, including creating a bank. States cannot tax federal institutions, as the power to tax is the power to destroy."
+    },
+    "respondent": {
+      "name": "State of Maryland",
+      "argument": "The Constitution does not explicitly authorize a national bank. States retain sovereignty and can tax institutions operating within their borders."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["10"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "marbury-v-madison",
+    "name": "Marbury v. Madison",
+    "year": 1803,
+    "summary": "William Marbury was appointed a justice of the peace but never received his commission. He asked the Supreme Court to order the new administration to deliver it.",
+    "petitioner": {
+      "name": "William Marbury",
+      "argument": "The appointment was completed and the commission should be delivered. The Court should order the Secretary of State to perform his legal duty."
+    },
+    "respondent": {
+      "name": "James Madison, Secretary of State",
+      "argument": "The Court lacks authority to issue such an order. Political appointments are matters for the executive branch, not the judiciary."
+    },
+    "actualWinner": "respondent",
+    "amendments": [],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "baker-v-carr",
+    "name": "Baker v. Carr",
+    "year": 1962,
+    "summary": "Tennessee had not redrawn its legislative districts since 1901 despite major population shifts, causing severe malapportionment where some votes counted far more than others.",
+    "petitioner": {
+      "name": "Charles Baker",
+      "argument": "Voters in underrepresented districts are denied equal protection. The population disparities between districts make some citizens' votes worth far less than others."
+    },
+    "respondent": {
+      "name": "Joe Carr, Tennessee Secretary of State",
+      "argument": "Legislative apportionment is a political question that courts cannot resolve. The Constitution leaves this to state legislatures to work out through politics."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "rucho-v-common-cause",
+    "name": "Rucho v. Common Cause",
+    "year": 2019,
+    "summary": "North Carolina's congressional districts were drawn to maximize partisan advantage. Voters challenged the map as an unconstitutional partisan gerrymander.",
+    "petitioner": {
+      "name": "Robert Rucho (State Official)",
+      "argument": "Partisan gerrymandering claims are political questions beyond the reach of federal courts. There are no judicially manageable standards for deciding when partisanship goes too far."
+    },
+    "respondent": {
+      "name": "Common Cause",
+      "argument": "Extreme partisan gerrymandering violates the Constitution by entrenching one party in power regardless of voter preferences. Courts can and should provide a remedy."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1", "14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "nfib-v-sebelius",
+    "name": "NFIB v. Sebelius",
+    "year": 2012,
+    "summary": "The Affordable Care Act required most Americans to purchase health insurance or pay a penalty. States and businesses challenged this individual mandate.",
+    "petitioner": {
+      "name": "National Federation of Independent Business",
+      "argument": "Congress cannot compel people to purchase a product. The Commerce Clause allows regulation of economic activity, not mandating participation in commerce."
+    },
+    "respondent": {
+      "name": "Kathleen Sebelius, HHS Secretary",
+      "argument": "The healthcare market is unique because everyone eventually participates. Congress can regulate how people pay for healthcare they will inevitably receive."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["10"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "kennedy-v-bremerton",
+    "name": "Kennedy v. Bremerton School District",
+    "year": 2022,
+    "summary": "A public high school football coach was disciplined for kneeling in silent prayer on the field after games, sometimes joined by students.",
+    "petitioner": {
+      "name": "Joseph Kennedy",
+      "argument": "The coach's private prayer is protected by the Free Exercise and Free Speech Clauses. The government cannot fire someone for brief, personal religious expression."
+    },
+    "respondent": {
+      "name": "Bremerton School District",
+      "argument": "A coach praying on the field after games could be seen as school endorsement of religion. The Establishment Clause requires the school to maintain neutrality."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "dobbs-v-jackson",
+    "name": "Dobbs v. Jackson Women's Health",
+    "year": 2022,
+    "summary": "Mississippi banned most abortions after 15 weeks. The state's only abortion clinic challenged the law as inconsistent with the viability standard from Roe v. Wade.",
+    "petitioner": {
+      "name": "Thomas Dobbs, Mississippi Health Officer",
+      "argument": "Roe v. Wade was wrongly decided. The Constitution does not mention abortion, and this issue should be returned to the democratic process in each state."
+    },
+    "respondent": {
+      "name": "Jackson Women's Health Organization",
+      "argument": "For 50 years, the right to abortion before viability has been recognized as fundamental. Overturning this precedent would harm millions of women who have relied on it."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "students-for-fair-admissions-v-harvard",
+    "name": "Students for Fair Admissions v. Harvard",
+    "year": 2023,
+    "summary": "Harvard's admissions process considered race as one factor in evaluating applicants. An organization challenged this as unconstitutional discrimination.",
+    "petitioner": {
+      "name": "Students for Fair Admissions",
+      "argument": "The Equal Protection Clause forbids racial classifications. Admissions should be based on individual merit, not race. Race-conscious admissions discriminate against certain groups."
+    },
+    "respondent": {
+      "name": "Harvard University",
+      "argument": "Considering race as one of many factors promotes educational diversity, which benefits all students. The program is narrowly tailored and follows Supreme Court precedent."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "west-virginia-v-epa",
+    "name": "West Virginia v. EPA",
+    "year": 2022,
+    "summary": "The EPA issued regulations requiring power plants to shift from coal to cleaner energy sources. States and coal companies challenged the agency's authority.",
+    "petitioner": {
+      "name": "State of West Virginia",
+      "argument": "Congress never clearly authorized the EPA to restructure the entire energy sector. Such major policy decisions require explicit congressional authorization."
+    },
+    "respondent": {
+      "name": "Environmental Protection Agency",
+      "argument": "The Clean Air Act gives EPA broad authority to regulate air pollution. Setting emission standards that encourage cleaner energy falls within this mandate."
+    },
+    "actualWinner": "petitioner",
+    "amendments": [],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "new-york-times-v-us",
+    "name": "New York Times v. United States",
+    "year": 1971,
+    "summary": "The government sought to prevent newspapers from publishing classified documents about the Vietnam War known as the Pentagon Papers.",
+    "petitioner": {
+      "name": "New York Times",
+      "argument": "The First Amendment prohibits prior restraints on publication. The press has a vital role in informing citizens about government actions, especially regarding war."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Publishing classified information could harm national security and endanger troops. The government has the power to protect military secrets during wartime."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "reynolds-v-sims",
+    "name": "Reynolds v. Sims",
+    "year": 1964,
+    "summary": "Alabama's legislative districts had severe population inequalities, with some districts having many times more residents than others but the same representation.",
+    "petitioner": {
+      "name": "M.O. Sims",
+      "argument": "The Equal Protection Clause requires that legislative districts be roughly equal in population. One person's vote should count the same as another's."
+    },
+    "respondent": {
+      "name": "B.A. Reynolds, Alabama Official",
+      "argument": "States can use factors other than population in drawing districts, similar to the U.S. Senate. Geographic and political subdivisions are legitimate considerations."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  }
+]
