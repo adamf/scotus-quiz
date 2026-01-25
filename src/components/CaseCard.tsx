@@ -4,9 +4,10 @@ import { useMemo } from "react";
 interface CaseCardProps {
   caseData: Case;
   onChoose: (choice: "petitioner" | "respondent") => void;
+  showCaseDetails?: boolean;
 }
 
-export default function CaseCard({ caseData, onChoose }: CaseCardProps) {
+export default function CaseCard({ caseData, onChoose, showCaseDetails = false }: CaseCardProps) {
   // Randomize which side appears on the left vs right to avoid bias
   const showPetitionerFirst = useMemo(
     () => Math.random() > 0.5,
@@ -25,18 +26,29 @@ export default function CaseCard({ caseData, onChoose }: CaseCardProps) {
 
   return (
     <div className="w-full max-w-4xl">
-      <div className="mb-6 text-center">
-        <h2 className="mb-1 text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
-          {caseData.name}
-        </h2>
-        <p className="text-lg text-slate-500 dark:text-slate-400">
-          {caseData.year}
-        </p>
-      </div>
+      {showCaseDetails ? (
+        <div className="mb-6 text-center">
+          <h2 className="mb-1 text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
+            {caseData.name}
+          </h2>
+          <p className="text-lg text-slate-500 dark:text-slate-400">
+            {caseData.year}
+          </p>
+        </div>
+      ) : (
+        <div className="mb-6 text-center">
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
+            The Case
+          </h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            Case name revealed after you decide
+          </p>
+        </div>
+      )}
 
       <div className="mb-8 rounded-lg border border-slate-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-800">
         <h3 className="mb-3 font-semibold text-slate-700 dark:text-slate-300">
-          The Case:
+          The Dispute:
         </h3>
         <p className="leading-relaxed text-slate-600 dark:text-slate-400">
           {caseData.summary}

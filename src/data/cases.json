@@ -950,5 +950,957 @@
     "actualWinner": "petitioner",
     "amendments": ["14"],
     "amendmentStance": "expand"
+  },
+  {
+    "id": "escobedo-v-illinois",
+    "name": "Escobedo v. Illinois",
+    "year": 1964,
+    "summary": "Danny Escobedo was arrested for murder and repeatedly asked to see his lawyer during interrogation. Police refused and obtained incriminating statements.",
+    "petitioner": {
+      "name": "Danny Escobedo",
+      "argument": "The Sixth Amendment right to counsel attaches when a suspect becomes the focus of an investigation. Denying access to an attorney during critical interrogation violates this right."
+    },
+    "respondent": {
+      "name": "State of Illinois",
+      "argument": "The right to counsel only applies after formal charges are filed. Allowing lawyers during all police questioning would severely hamper criminal investigations."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["6"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "weeks-v-united-states",
+    "name": "Weeks v. United States",
+    "year": 1914,
+    "summary": "Police entered Fremont Weeks' home without a warrant and seized papers used to convict him of illegal gambling through the mail.",
+    "petitioner": {
+      "name": "Fremont Weeks",
+      "argument": "Evidence obtained through an unconstitutional search cannot be used in federal court. The Fourth Amendment would be meaningless if illegally seized evidence were admissible."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "The focus should be on the truth of evidence, not how it was obtained. Excluding reliable evidence lets guilty people go free."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "katz-v-united-states",
+    "name": "Katz v. United States",
+    "year": 1967,
+    "summary": "FBI agents attached an electronic listening device to the outside of a public phone booth to record Charles Katz's conversations about illegal gambling.",
+    "petitioner": {
+      "name": "Charles Katz",
+      "argument": "The Fourth Amendment protects people, not just places. A person who enters a phone booth and closes the door has a reasonable expectation of privacy that requires a warrant to breach."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "No physical intrusion occurred since the device was on the outside of the booth. The Fourth Amendment only protects against physical trespass into protected areas."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "kyllo-v-united-states",
+    "name": "Kyllo v. United States",
+    "year": 2001,
+    "summary": "Police used a thermal imaging device from across the street to detect heat patterns in Danny Kyllo's home, suggesting he was growing marijuana with heat lamps.",
+    "petitioner": {
+      "name": "Danny Kyllo",
+      "argument": "Using technology to explore details of a private home that would otherwise require physical intrusion constitutes a search requiring a warrant."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "The device only detected heat radiating from the outside of the house. No intimate details were revealed, and the technology is commonly available."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "illinois-v-gates",
+    "name": "Illinois v. Gates",
+    "year": 1983,
+    "summary": "Police received an anonymous letter with detailed predictions about a couple's drug trafficking activities. A warrant was issued based largely on this tip.",
+    "petitioner": {
+      "name": "State of Illinois",
+      "argument": "Courts should use a practical, common-sense approach to evaluating tips. The totality of circumstances here provided probable cause for the warrant."
+    },
+    "respondent": {
+      "name": "Lance and Susan Gates",
+      "argument": "Anonymous tips must meet strict reliability standards. The letter failed to establish the informant's credibility or basis of knowledge as required by precedent."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "tennessee-v-garner",
+    "name": "Tennessee v. Garner",
+    "year": 1985,
+    "summary": "A police officer shot and killed an unarmed 15-year-old fleeing from a suspected burglary. State law authorized deadly force against any fleeing suspect.",
+    "petitioner": {
+      "name": "State of Tennessee",
+      "argument": "States can authorize police to use deadly force to prevent any felony suspect from escaping. This has been the common law rule for centuries."
+    },
+    "respondent": {
+      "name": "Cleamtee Garner (father)",
+      "argument": "The Fourth Amendment requires that force used in a seizure be reasonable. Killing an unarmed, non-dangerous suspect to prevent escape is excessive."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "graham-v-connor",
+    "name": "Graham v. Connor",
+    "year": 1989,
+    "summary": "Dethorne Graham, a diabetic, was roughly handled by police who suspected him of theft when he was actually experiencing a diabetic reaction.",
+    "petitioner": {
+      "name": "Dethorne Graham",
+      "argument": "Excessive force claims should be analyzed under the Fourth Amendment's reasonableness standard, which provides clearer protection than substantive due process."
+    },
+    "respondent": {
+      "name": "Officer Connor",
+      "argument": "The officers acted in good faith based on the circumstances they observed. Courts should defer to split-second judgments made by officers on the scene."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "whren-v-united-states",
+    "name": "Whren v. United States",
+    "year": 1996,
+    "summary": "Plainclothes officers in an unmarked car stopped a vehicle for a traffic violation in a high drug area. During the stop, they observed drugs in plain view.",
+    "petitioner": {
+      "name": "Michael Whren",
+      "argument": "The traffic stop was pretextual - the officers' real motive was to search for drugs, not enforce traffic laws. This violates the Fourth Amendment."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "As long as officers have objective justification for a stop (the traffic violation), their subjective motivations are irrelevant to Fourth Amendment analysis."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "utah-v-strieff",
+    "name": "Utah v. Strieff",
+    "year": 2016,
+    "summary": "An officer made an illegal stop but then discovered an outstanding warrant. A search incident to arrest on the warrant revealed drugs.",
+    "petitioner": {
+      "name": "State of Utah",
+      "argument": "The discovery of a valid warrant broke the connection between the illegal stop and the evidence. The exclusionary rule should not apply."
+    },
+    "respondent": {
+      "name": "Edward Strieff",
+      "argument": "Allowing evidence from illegal stops undermines the Fourth Amendment. Police could routinely make illegal stops hoping to find outstanding warrants."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "birchfield-v-north-dakota",
+    "name": "Birchfield v. North Dakota",
+    "year": 2016,
+    "summary": "States criminalized refusing to submit to blood or breath tests for drunk driving suspects. Drivers challenged these laws as unconstitutional.",
+    "petitioner": {
+      "name": "Danny Birchfield",
+      "argument": "A blood draw is a significant intrusion that requires a warrant. Criminalizing refusal to consent to a warrantless search is unconstitutional."
+    },
+    "respondent": {
+      "name": "State of North Dakota",
+      "argument": "Implied consent laws are a reasonable condition of driving. The state's interest in highway safety justifies these requirements."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "arizona-v-gant",
+    "name": "Arizona v. Gant",
+    "year": 2009,
+    "summary": "Police arrested Rodney Gant for driving with a suspended license, handcuffed him, and secured him in a patrol car. They then searched his vehicle and found cocaine.",
+    "petitioner": {
+      "name": "State of Arizona",
+      "argument": "Police can search a vehicle incident to arrest regardless of whether the arrestee could access it. This bright-line rule provides clarity for officers."
+    },
+    "respondent": {
+      "name": "Rodney Gant",
+      "argument": "Once an arrestee is secured and cannot access the vehicle, there is no justification for a warrantless search. The search here was unreasonable."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "berghuis-v-thompkins",
+    "name": "Berghuis v. Thompkins",
+    "year": 2010,
+    "summary": "Van Chester Thompkins remained mostly silent during a three-hour interrogation but eventually made incriminating statements. He never explicitly invoked his right to remain silent.",
+    "petitioner": {
+      "name": "Warden Berghuis",
+      "argument": "A suspect must unambiguously invoke the right to remain silent. Thompkins' statements were voluntary and admissible since he never clearly invoked his rights."
+    },
+    "respondent": {
+      "name": "Van Chester Thompkins",
+      "argument": "Remaining silent for hours clearly indicates a suspect wishes to invoke Miranda rights. Requiring explicit invocation undermines the protection."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "salinas-v-texas",
+    "name": "Salinas v. Texas",
+    "year": 2013,
+    "summary": "Genovevo Salinas voluntarily answered police questions but fell silent when asked if his shotgun would match shells at a murder scene. Prosecutors used his silence against him at trial.",
+    "petitioner": {
+      "name": "State of Texas",
+      "argument": "The Fifth Amendment only protects those who expressly invoke it. Salinas never claimed the privilege, so his silence could be used as evidence."
+    },
+    "respondent": {
+      "name": "Genovevo Salinas",
+      "argument": "Using a suspect's silence as evidence of guilt violates the Fifth Amendment. The privilege should not require magic words to invoke."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "kansas-v-hendricks",
+    "name": "Kansas v. Hendricks",
+    "year": 1997,
+    "summary": "Kansas passed a law allowing indefinite civil commitment of sexually violent predators after they complete their prison sentences. A convicted child molester challenged it.",
+    "petitioner": {
+      "name": "State of Kansas",
+      "argument": "Civil commitment of dangerous individuals is not punishment but treatment. The state can confine people who pose a danger due to mental abnormality."
+    },
+    "respondent": {
+      "name": "Leroy Hendricks",
+      "argument": "This is double jeopardy - being punished twice for the same crime. The law is punitive, not civil, and violates the Constitution."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "timbs-v-indiana",
+    "name": "Timbs v. Indiana",
+    "year": 2019,
+    "summary": "After Tyson Timbs pleaded guilty to selling $225 worth of heroin, Indiana seized his $42,000 Land Rover as an instrumentality of the crime.",
+    "petitioner": {
+      "name": "Tyson Timbs",
+      "argument": "The Excessive Fines Clause applies to state forfeitures. Seizing a vehicle worth nearly four times the maximum fine is grossly disproportionate."
+    },
+    "respondent": {
+      "name": "State of Indiana",
+      "argument": "The Eighth Amendment's Excessive Fines Clause has not been incorporated against the states. Indiana can determine appropriate forfeitures."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "kennedy-v-louisiana",
+    "name": "Kennedy v. Louisiana",
+    "year": 2008,
+    "summary": "Louisiana sentenced Patrick Kennedy to death for the rape of his eight-year-old stepdaughter, a crime that did not result in the victim's death.",
+    "petitioner": {
+      "name": "Patrick Kennedy",
+      "argument": "The Eighth Amendment prohibits the death penalty for crimes that do not result in death. Evolving standards of decency reject capital punishment for rape."
+    },
+    "respondent": {
+      "name": "State of Louisiana",
+      "argument": "Child rape is a uniquely heinous crime causing devastating harm. States should be able to impose the ultimate penalty to protect children."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "graham-v-florida",
+    "name": "Graham v. Florida",
+    "year": 2010,
+    "summary": "Terrance Graham committed armed robbery at age 16 and later violated probation. He was sentenced to life without parole for non-homicide offenses.",
+    "petitioner": {
+      "name": "Terrance Graham",
+      "argument": "Life without parole for a juvenile who did not commit homicide is cruel and unusual. Juveniles have capacity for change and deserve a chance at release."
+    },
+    "respondent": {
+      "name": "State of Florida",
+      "argument": "Graham was a repeat violent offender who showed he was incorrigible. States can determine that some juvenile offenders are beyond rehabilitation."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "harmelin-v-michigan",
+    "name": "Harmelin v. Michigan",
+    "year": 1991,
+    "summary": "Ronald Harmelin was sentenced to mandatory life without parole for possessing 672 grams of cocaine. He challenged the sentence as disproportionate.",
+    "petitioner": {
+      "name": "Ronald Harmelin",
+      "argument": "A mandatory life sentence for a first-time drug offense with no violence is grossly disproportionate and constitutes cruel and unusual punishment."
+    },
+    "respondent": {
+      "name": "State of Michigan",
+      "argument": "The Eighth Amendment does not require strict proportionality for prison sentences. States can treat drug trafficking as an extremely serious offense."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["8"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "glossip-v-gross",
+    "name": "Glossip v. Gross",
+    "year": 2015,
+    "summary": "Oklahoma death row inmates challenged the use of the sedative midazolam in lethal injections, arguing it created an unacceptable risk of severe pain.",
+    "petitioner": {
+      "name": "Richard Glossip et al.",
+      "argument": "Midazolam does not reliably render inmates unconscious, risking excruciating pain from the subsequent drugs. This constitutes cruel and unusual punishment."
+    },
+    "respondent": {
+      "name": "Kevin Gross, Oklahoma Corrections Director",
+      "argument": "Inmates challenging a method of execution must identify a known and available alternative. They have not done so here."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["8"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "hall-v-florida",
+    "name": "Hall v. Florida",
+    "year": 2014,
+    "summary": "Freddie Lee Hall had an IQ of 71 and was sentenced to death. Florida used a strict IQ cutoff of 70 to determine intellectual disability.",
+    "petitioner": {
+      "name": "Freddie Lee Hall",
+      "argument": "A rigid IQ cutoff ignores the standard error of measurement in IQ tests. Courts must consider all evidence of intellectual disability."
+    },
+    "respondent": {
+      "name": "State of Florida",
+      "argument": "A bright-line rule at 70 provides clarity and consistency. Hall's IQ of 71 means he does not meet the clinical definition of intellectual disability."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "coker-v-georgia",
+    "name": "Coker v. Georgia",
+    "year": 1977,
+    "summary": "Ehrlich Coker escaped from prison and raped a woman during a robbery. Georgia sentenced him to death for the rape of an adult woman.",
+    "petitioner": {
+      "name": "Ehrlich Coker",
+      "argument": "The death penalty is grossly disproportionate punishment for the rape of an adult woman. The sentence is excessive compared to the crime."
+    },
+    "respondent": {
+      "name": "State of Georgia",
+      "argument": "Rape is a violent crime causing severe trauma. States can determine that capital punishment is appropriate for this serious offense."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "strickland-v-washington",
+    "name": "Strickland v. Washington",
+    "year": 1984,
+    "summary": "David Washington pleaded guilty to murder after his lawyer failed to investigate and present mitigating evidence at sentencing. He was sentenced to death.",
+    "petitioner": {
+      "name": "David Washington",
+      "argument": "Counsel's failure to investigate and present mitigating evidence fell below professional standards and prejudiced the outcome. This violated the Sixth Amendment."
+    },
+    "respondent": {
+      "name": "Louie Wainwright, Florida Corrections Secretary",
+      "argument": "Counsel made reasonable strategic decisions given the circumstances. The defendant must show both deficient performance and actual prejudice."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["6"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "padilla-v-kentucky",
+    "name": "Padilla v. Kentucky",
+    "year": 2010,
+    "summary": "Jose Padilla, a lawful permanent resident, pleaded guilty to drug charges after his lawyer told him not to worry about deportation. He faced mandatory deportation.",
+    "petitioner": {
+      "name": "Jose Padilla",
+      "argument": "Defense counsel must advise noncitizen clients about deportation consequences of guilty pleas. Failing to do so is ineffective assistance."
+    },
+    "respondent": {
+      "name": "Commonwealth of Kentucky",
+      "argument": "Deportation is a collateral consequence of conviction, not a direct criminal penalty. Lawyers have no duty to advise on immigration consequences."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["6"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "lafler-v-cooper",
+    "name": "Lafler v. Cooper",
+    "year": 2012,
+    "summary": "Anthony Cooper's lawyer advised him to reject a favorable plea offer, incorrectly saying the prosecution couldn't prove intent. Cooper was convicted and received a much longer sentence.",
+    "petitioner": {
+      "name": "Blaine Lafler, Warden",
+      "argument": "There was no constitutional violation because Cooper received a fair trial. The Sixth Amendment only guarantees effective assistance at trial."
+    },
+    "respondent": {
+      "name": "Anthony Cooper",
+      "argument": "The Sixth Amendment right to counsel extends to the plea bargaining process. Ineffective advice that causes rejection of a favorable plea violates that right."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["6"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "crawford-v-washington",
+    "name": "Crawford v. Washington",
+    "year": 2004,
+    "summary": "Michael Crawford was convicted partly based on his wife's recorded statement to police, which she could not testify about due to spousal privilege.",
+    "petitioner": {
+      "name": "Michael Crawford",
+      "argument": "The Confrontation Clause requires the opportunity to cross-examine witnesses whose testimonial statements are used against a defendant."
+    },
+    "respondent": {
+      "name": "State of Washington",
+      "argument": "The statement was reliable under traditional hearsay exceptions. The Confrontation Clause is satisfied when statements bear adequate indicia of reliability."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["6"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "batson-v-kentucky",
+    "name": "Batson v. Kentucky",
+    "year": 1986,
+    "summary": "James Batson, a Black man, was tried by an all-white jury after the prosecutor used peremptory challenges to remove all Black potential jurors.",
+    "petitioner": {
+      "name": "James Batson",
+      "argument": "Using peremptory challenges to exclude jurors based on race violates the Equal Protection Clause. Defendants are entitled to a jury selected without discrimination."
+    },
+    "respondent": {
+      "name": "Commonwealth of Kentucky",
+      "argument": "Peremptory challenges are traditionally exercised without explanation. Requiring justification would undermine this important trial tool."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "jeb-v-alabama",
+    "name": "J.E.B. v. Alabama",
+    "year": 1994,
+    "summary": "In a paternity suit, the state used peremptory strikes to remove male jurors, resulting in an all-female jury.",
+    "petitioner": {
+      "name": "J.E.B.",
+      "argument": "Gender-based peremptory strikes violate the Equal Protection Clause just as race-based strikes do. Such discrimination harms the excluded jurors and the justice system."
+    },
+    "respondent": {
+      "name": "State of Alabama",
+      "argument": "Gender discrimination in jury selection is less harmful than racial discrimination. Parties should have flexibility in selecting jurors."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "snyder-v-louisiana",
+    "name": "Snyder v. Louisiana",
+    "year": 2008,
+    "summary": "Allen Snyder, a Black man, was convicted by a jury from which the prosecutor struck all five Black prospective jurors using peremptory challenges.",
+    "petitioner": {
+      "name": "Allen Snyder",
+      "argument": "The prosecutor's explanations for striking Black jurors were pretextual. The pattern of strikes demonstrates discriminatory intent violating Batson."
+    },
+    "respondent": {
+      "name": "State of Louisiana",
+      "argument": "The prosecutor offered race-neutral explanations for each strike. Trial courts are in the best position to evaluate credibility."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "flowers-v-mississippi",
+    "name": "Flowers v. Mississippi",
+    "year": 2019,
+    "summary": "Curtis Flowers was tried six times for the same murders. The same prosecutor struck 41 of 42 Black prospective jurors across all trials.",
+    "petitioner": {
+      "name": "Curtis Flowers",
+      "argument": "The prosecutor's long history of striking Black jurors shows a pattern of discrimination. The strikes in the sixth trial violated Batson."
+    },
+    "respondent": {
+      "name": "State of Mississippi",
+      "argument": "Each trial must be evaluated independently. The prosecutor provided race-neutral reasons for the strikes in the sixth trial."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "united-states-v-jones",
+    "name": "United States v. Jones",
+    "year": 2012,
+    "summary": "FBI agents attached a GPS tracking device to Antoine Jones's vehicle and monitored his movements for 28 days without a valid warrant.",
+    "petitioner": {
+      "name": "Antoine Jones",
+      "argument": "Attaching a GPS device to a vehicle and using it to monitor movement constitutes a search requiring a warrant under the Fourth Amendment."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Monitoring a vehicle on public roads reveals no private information. People have no reasonable expectation of privacy in their public movements."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "florida-v-jardines",
+    "name": "Florida v. Jardines",
+    "year": 2013,
+    "summary": "Police brought a drug-sniffing dog to the front porch of Joelis Jardines's home, where the dog alerted to drugs inside.",
+    "petitioner": {
+      "name": "State of Florida",
+      "argument": "The front porch is not part of the home's protected curtilage. Using a dog on a porch is no different than a visitor knocking on the door."
+    },
+    "respondent": {
+      "name": "Joelis Jardines",
+      "argument": "The home's porch is part of the curtilage protected by the Fourth Amendment. Bringing a drug dog there to investigate is an unlicensed search."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "rodriguez-v-united-states",
+    "name": "Rodriguez v. United States",
+    "year": 2015,
+    "summary": "After completing a traffic stop, an officer detained Dennys Rodriguez for seven additional minutes until a drug dog arrived and alerted.",
+    "petitioner": {
+      "name": "Dennys Rodriguez",
+      "argument": "A traffic stop cannot be extended beyond its original purpose without reasonable suspicion. The seven-minute delay was unconstitutional."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "A brief delay of seven or eight minutes is de minimis and does not meaningfully extend the stop or violate the Fourth Amendment."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "heien-v-north-carolina",
+    "name": "Heien v. North Carolina",
+    "year": 2014,
+    "summary": "An officer stopped Nicholas Heien for having a broken brake light, believing state law required two working brake lights. The law actually only required one.",
+    "petitioner": {
+      "name": "State of North Carolina",
+      "argument": "An officer's reasonable mistake of law can still provide reasonable suspicion for a stop. The Fourth Amendment requires reasonableness, not perfection."
+    },
+    "respondent": {
+      "name": "Nicholas Heien",
+      "argument": "Citizens are expected to know the law and cannot claim ignorance as a defense. Officers should be held to the same standard."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "maryland-v-king",
+    "name": "Maryland v. King",
+    "year": 2013,
+    "summary": "Alonzo King was arrested for assault and had his DNA collected through a cheek swab. The sample matched an unsolved rape case.",
+    "petitioner": {
+      "name": "State of Maryland",
+      "argument": "DNA collection upon arrest is like fingerprinting - a reasonable booking procedure. It helps identify arrestees and solve serious crimes."
+    },
+    "respondent": {
+      "name": "Alonzo King",
+      "argument": "DNA collection is an intrusive search that reveals private genetic information. It requires individualized suspicion, not just arrest."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "navarette-v-california",
+    "name": "Navarette v. California",
+    "year": 2014,
+    "summary": "Police stopped a truck based solely on an anonymous 911 call reporting erratic driving. They found marijuana during the stop.",
+    "petitioner": {
+      "name": "State of California",
+      "argument": "The 911 call provided sufficient indicia of reliability to justify a brief stop. Anonymous tips about dangerous driving require immediate action."
+    },
+    "respondent": {
+      "name": "Lorenzo Navarette",
+      "argument": "Anonymous tips without police corroboration cannot justify a stop. This allows anyone to sic police on someone with a phone call."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "miller-v-california",
+    "name": "Miller v. California",
+    "year": 1973,
+    "summary": "Marvin Miller was convicted for mailing unsolicited sexually explicit advertising. He challenged the obscenity conviction under the First Amendment.",
+    "petitioner": {
+      "name": "Marvin Miller",
+      "argument": "The First Amendment protects sexual expression between consenting adults. Obscenity laws are too vague and chill protected speech."
+    },
+    "respondent": {
+      "name": "State of California",
+      "argument": "Obscene material is not protected speech. States can regulate material that appeals to prurient interests and lacks serious value."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "reno-v-aclu",
+    "name": "Reno v. ACLU",
+    "year": 1997,
+    "summary": "Congress passed the Communications Decency Act criminalizing transmission of indecent material to minors over the internet.",
+    "petitioner": {
+      "name": "Janet Reno, Attorney General",
+      "argument": "The government has a compelling interest in protecting minors from harmful material online. The internet requires regulation like broadcast media."
+    },
+    "respondent": {
+      "name": "American Civil Liberties Union",
+      "argument": "The law is unconstitutionally vague and overbroad. It would suppress vast amounts of protected speech between adults."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "brown-v-ema",
+    "name": "Brown v. Entertainment Merchants Association",
+    "year": 2011,
+    "summary": "California banned the sale of violent video games to minors without parental consent. The video game industry challenged the law.",
+    "petitioner": {
+      "name": "Edmund Brown, California Governor",
+      "argument": "States can protect children from violent content just as they can from sexual content. Studies show violent games harm minors."
+    },
+    "respondent": {
+      "name": "Entertainment Merchants Association",
+      "argument": "Video games are protected speech like books and movies. The law singles out this medium for content-based restrictions without justification."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "united-states-v-stevens",
+    "name": "United States v. Stevens",
+    "year": 2010,
+    "summary": "Robert Stevens was convicted under a federal law banning depictions of animal cruelty for selling videos of dogfighting.",
+    "petitioner": {
+      "name": "United States",
+      "argument": "Depictions of animal cruelty, like obscenity and child pornography, fall outside First Amendment protection due to their minimal social value."
+    },
+    "respondent": {
+      "name": "Robert Stevens",
+      "argument": "The law is overbroad and could criminalize hunting videos, nature documentaries, and other protected speech. Content-based bans require narrow tailoring."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "matal-v-tam",
+    "name": "Matal v. Tam",
+    "year": 2017,
+    "summary": "Simon Tam sought to register 'The Slants' as a trademark for his Asian-American band. The Patent Office denied registration under the disparagement clause.",
+    "petitioner": {
+      "name": "Joseph Matal, Patent Office Director",
+      "argument": "Denying registration for disparaging marks does not prevent their use. The government can decline to subsidize offensive speech."
+    },
+    "respondent": {
+      "name": "Simon Tam",
+      "argument": "The disparagement clause discriminates based on viewpoint. The government cannot deny benefits because it disapproves of a message."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "reed-v-town-of-gilbert",
+    "name": "Reed v. Town of Gilbert",
+    "year": 2015,
+    "summary": "A church challenged a town sign code that treated temporary directional signs differently from political and ideological signs.",
+    "petitioner": {
+      "name": "Good News Community Church",
+      "argument": "The sign code is content-based because it treats signs differently based on their message. It must satisfy strict scrutiny."
+    },
+    "respondent": {
+      "name": "Town of Gilbert",
+      "argument": "The code does not discriminate based on viewpoint. It uses neutral categories and serves legitimate aesthetic and safety interests."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "303-creative-v-elenis",
+    "name": "303 Creative v. Elenis",
+    "year": 2023,
+    "summary": "A web designer wanted to create wedding websites but refused to create them for same-sex couples due to religious beliefs. Colorado law required equal service.",
+    "petitioner": {
+      "name": "Lorie Smith, 303 Creative",
+      "argument": "The First Amendment protects artists from being compelled to create speech that violates their beliefs. Website design is expressive activity."
+    },
+    "respondent": {
+      "name": "Aubrey Elenis, Colorado Civil Rights Director",
+      "argument": "Public accommodations laws ensure equal access to services. Businesses open to the public cannot discriminate based on customer identity."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "packingham-v-north-carolina",
+    "name": "Packingham v. North Carolina",
+    "year": 2017,
+    "summary": "North Carolina barred registered sex offenders from accessing social media websites. Lester Packingham was prosecuted for posting on Facebook about a traffic ticket.",
+    "petitioner": {
+      "name": "Lester Packingham",
+      "argument": "Social media is a vital platform for First Amendment activity. The blanket ban sweeps in protected speech far beyond any legitimate interest."
+    },
+    "respondent": {
+      "name": "State of North Carolina",
+      "argument": "The state has a compelling interest in protecting children from predators. Social media provides sex offenders easy access to potential victims."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "elonis-v-united-states",
+    "name": "Elonis v. United States",
+    "year": 2015,
+    "summary": "Anthony Elonis posted violent rap lyrics about killing his estranged wife on Facebook. He was convicted of making threats.",
+    "petitioner": {
+      "name": "Anthony Elonis",
+      "argument": "Conviction requires proof that the speaker intended the statements as threats. Negligence is not enough for this serious federal crime."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "The statute only requires that a reasonable person would view the statements as threats. Requiring proof of intent would make the law unenforceable."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "counterman-v-colorado",
+    "name": "Counterman v. Colorado",
+    "year": 2023,
+    "summary": "Billy Counterman sent hundreds of Facebook messages to a singer who found them threatening. Colorado convicted him without proving he knew the messages were threatening.",
+    "petitioner": {
+      "name": "Billy Counterman",
+      "argument": "True threats prosecutions require proof the speaker was aware the statements could be perceived as threatening. A purely objective standard chills protected speech."
+    },
+    "respondent": {
+      "name": "State of Colorado",
+      "argument": "Whether speech is threatening should be judged from the victim's perspective. Requiring subjective intent would let stalkers escape accountability."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "us-v-alvarez",
+    "name": "United States v. Alvarez",
+    "year": 2012,
+    "summary": "Xavier Alvarez falsely claimed he received the Medal of Honor. He was prosecuted under the Stolen Valor Act for lying about military decorations.",
+    "petitioner": {
+      "name": "Xavier Alvarez",
+      "argument": "False statements alone are not unprotected. The government cannot criminalize lies that cause no legally cognizable harm."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Lies about military honors undermine the medal system and disrespect real heroes. Such false speech has no First Amendment value."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "town-of-greece-v-galloway",
+    "name": "Town of Greece v. Galloway",
+    "year": 2014,
+    "summary": "The town of Greece, New York opened its board meetings with prayers, predominantly Christian. Residents challenged this as establishment of religion.",
+    "petitioner": {
+      "name": "Town of Greece",
+      "argument": "Legislative prayer has a long historical tradition. The prayers do not coerce participation and are consistent with the Establishment Clause."
+    },
+    "respondent": {
+      "name": "Susan Galloway",
+      "argument": "The predominantly Christian prayers amount to government endorsement of religion. Citizens should not face religious exercise to participate in government."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "american-legion-v-aha",
+    "name": "American Legion v. American Humanist Association",
+    "year": 2019,
+    "summary": "A 40-foot cross war memorial stood on public land in Maryland for nearly a century. Humanists challenged it as an establishment of religion.",
+    "petitioner": {
+      "name": "American Legion",
+      "argument": "The cross has acquired secular meaning as a war memorial over time. Removing longstanding monuments would show hostility to religion."
+    },
+    "respondent": {
+      "name": "American Humanist Association",
+      "argument": "A 40-foot cross on public land is an obvious government endorsement of Christianity. Non-Christians are excluded by this religious symbol."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "hosanna-tabor-v-eeoc",
+    "name": "Hosanna-Tabor v. EEOC",
+    "year": 2012,
+    "summary": "A Lutheran school fired a teacher who threatened to sue over a disability dispute. The teacher claimed employment discrimination; the school claimed religious exemption.",
+    "petitioner": {
+      "name": "Hosanna-Tabor Evangelical Lutheran Church",
+      "argument": "The ministerial exception bars government from interfering with religious organizations' selection of ministers. Employment laws cannot apply to religious leaders."
+    },
+    "respondent": {
+      "name": "Equal Employment Opportunity Commission",
+      "argument": "Anti-discrimination laws should apply to all employers. The teacher's primary duties were secular, not religious."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "burwell-v-hobby-lobby",
+    "name": "Burwell v. Hobby Lobby",
+    "year": 2014,
+    "summary": "The Affordable Care Act required employer health plans to cover contraception. Hobby Lobby, a closely held corporation, objected on religious grounds.",
+    "petitioner": {
+      "name": "Sylvia Burwell, HHS Secretary",
+      "argument": "For-profit corporations cannot exercise religion. The contraception mandate serves compelling interests in women's health and gender equality."
+    },
+    "respondent": {
+      "name": "Hobby Lobby Stores",
+      "argument": "Closely held corporations can exercise religion through their owners. The mandate substantially burdens religious exercise without using the least restrictive means."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "fulton-v-philadelphia",
+    "name": "Fulton v. Philadelphia",
+    "year": 2021,
+    "summary": "Philadelphia stopped placing foster children with Catholic Social Services because the agency refused to certify same-sex couples as foster parents.",
+    "petitioner": {
+      "name": "Sharonell Fulton and Catholic Social Services",
+      "argument": "The city's action substantially burdens religious exercise. It cannot exclude a religious agency for following its sincere beliefs about marriage."
+    },
+    "respondent": {
+      "name": "City of Philadelphia",
+      "argument": "Anti-discrimination requirements are neutral and generally applicable. The city cannot subsidize discrimination against same-sex couples."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "grutter-v-bollinger",
+    "name": "Grutter v. Bollinger",
+    "year": 2003,
+    "summary": "The University of Michigan Law School considered race as a factor in admissions to achieve a diverse student body. A rejected white applicant sued.",
+    "petitioner": {
+      "name": "Barbara Grutter",
+      "argument": "Using race in admissions violates the Equal Protection Clause. The school uses race to achieve a racial balance rather than true diversity."
+    },
+    "respondent": {
+      "name": "Lee Bollinger, University President",
+      "argument": "Student body diversity is a compelling interest. The holistic review considers race as one factor among many without using quotas."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "parents-involved-v-seattle",
+    "name": "Parents Involved v. Seattle School District",
+    "year": 2007,
+    "summary": "Seattle and Louisville used race as a factor in assigning students to schools to achieve racial integration.",
+    "petitioner": {
+      "name": "Parents Involved in Community Schools",
+      "argument": "Using race to assign students to schools is unconstitutional. The districts are not remedying past discrimination but seeking racial balance."
+    },
+    "respondent": {
+      "name": "Seattle School District",
+      "argument": "Avoiding racial isolation and promoting diversity are compelling interests. Race-conscious assignments are narrowly tailored to these goals."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "schuette-v-bamn",
+    "name": "Schuette v. BAMN",
+    "year": 2014,
+    "summary": "Michigan voters amended their constitution to ban affirmative action in public university admissions. Civil rights groups challenged the amendment.",
+    "petitioner": {
+      "name": "Bill Schuette, Michigan Attorney General",
+      "argument": "Voters can choose to prohibit racial preferences. This exercises democratic self-governance and does not violate equal protection."
+    },
+    "respondent": {
+      "name": "Coalition to Defend Affirmative Action (BAMN)",
+      "argument": "The amendment restructures the political process to disadvantage minorities seeking race-conscious policies. This violates equal protection."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "adarand-v-pena",
+    "name": "Adarand Constructors v. Pena",
+    "year": 1995,
+    "summary": "Federal law gave contractors financial incentives to hire minority subcontractors. A white-owned company challenged losing a bid to a minority firm.",
+    "petitioner": {
+      "name": "Adarand Constructors",
+      "argument": "All racial classifications by government must satisfy strict scrutiny. Federal affirmative action programs should be judged by the same standard as state programs."
+    },
+    "respondent": {
+      "name": "Federico Pena, Transportation Secretary",
+      "argument": "Federal remedial programs deserve deference. Congress has broad power to remedy nationwide discrimination."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5", "14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "ricci-v-destefano",
+    "name": "Ricci v. DeStefano",
+    "year": 2009,
+    "summary": "New Haven threw out firefighter promotion exam results because too few minorities passed. White and Hispanic firefighters who passed sued.",
+    "petitioner": {
+      "name": "Frank Ricci and fellow firefighters",
+      "argument": "Discarding test results because of the racial composition of successful candidates is intentional discrimination against those who passed."
+    },
+    "respondent": {
+      "name": "John DeStefano, New Haven Mayor",
+      "argument": "The city acted to avoid disparate impact liability. Certifying results that disproportionately excluded minorities could violate Title VII."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
   }
 ]
