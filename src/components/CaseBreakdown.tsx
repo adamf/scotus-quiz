@@ -50,6 +50,10 @@ export default function CaseBreakdown({ cases }: CaseBreakdownProps) {
               </span>
             </div>
 
+            <p className="mb-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+              {result.caseData.summary}
+            </p>
+
             <div className="mb-2 grid gap-2 text-sm sm:grid-cols-2">
               <div>
                 <span className="text-slate-600 dark:text-slate-400">
