@@ -17,6 +17,21 @@ export const metadata: Metadata = {
   title: "Supreme Court Quiz - How Would You Have Decided?",
   description:
     "Test your judicial reasoning by deciding landmark Supreme Court cases. Discover which constitutional amendments align with your values.",
+  metadataBase: new URL("https://scotus-quiz.vercel.app"),
+  openGraph: {
+    title: "Supreme Court Quiz - How Would You Have Decided?",
+    description:
+      "Test your judicial reasoning by deciding landmark Supreme Court cases. Discover which constitutional amendments align with your values.",
+    type: "website",
+    siteName: "Supreme Court Quiz",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Supreme Court Quiz - How Would You Have Decided?",
+    description:
+      "Test your judicial reasoning by deciding landmark Supreme Court cases.",
+    creator: "@WriteAheadLog",
+  },
 };
 
 export default function RootLayout({

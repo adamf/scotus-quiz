@@ -1,0 +1,47 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0f172a"/>
+
+  <!-- Subtle pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Decorative scales of justice icon (simplified) -->
+  <g transform="translate(600, 180)" opacity="0.1">
+    <circle cx="0" cy="0" r="120" stroke="#3b82f6" stroke-width="4" fill="none"/>
+    <line x1="0" y1="-80" x2="0" y2="80" stroke="#3b82f6" stroke-width="4"/>
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="#3b82f6" stroke-width="4"/>
+    <circle cx="-60" cy="30" r="25" stroke="#3b82f6" stroke-width="3" fill="none"/>
+    <circle cx="60" cy="30" r="25" stroke="#3b82f6" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="600" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    Supreme Court Quiz
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="36" fill="#94a3b8" text-anchor="middle">
+    How Would You Have Decided?
+  </text>
+
+  <!-- Description -->
+  <text x="600" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#64748b" text-anchor="middle">
+    Test your judicial reasoning on 160+ landmark cases
+  </text>
+
+  <!-- CTA Button-like element -->
+  <rect x="475" y="470" width="250" height="60" rx="30" fill="#3b82f6"/>
+  <text x="600" y="510" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">
+    Take the Quiz
+  </text>
+
+  <!-- Bottom attribution -->
+  <text x="600" y="590" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#475569" text-anchor="middle">
+    scotus-quiz.vercel.app
+  </text>
+</svg>
