@@ -1902,5 +1902,413 @@
     "actualWinner": "petitioner",
     "amendments": ["14"],
     "amendmentStance": "limit"
+  },
+  {
+    "id": "caetano-v-massachusetts",
+    "name": "Caetano v. Massachusetts",
+    "year": 2016,
+    "summary": "A woman was convicted for possessing a stun gun for self-defense against her abusive ex-boyfriend. Massachusetts law banned stun guns entirely.",
+    "petitioner": {
+      "name": "Jaime Caetano",
+      "argument": "The Second Amendment protects all bearable arms, not just those that existed in 1791. Stun guns are commonly used for self-defense and cannot be completely banned."
+    },
+    "respondent": {
+      "name": "Commonwealth of Massachusetts",
+      "argument": "Stun guns did not exist when the Constitution was written. States retain traditional authority to regulate weapons not contemplated by the Founders."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "nysrpa-v-bruen",
+    "name": "New York State Rifle & Pistol Assn. v. Bruen",
+    "year": 2022,
+    "summary": "New York required applicants for concealed carry permits to show 'proper cause' beyond general self-defense. Two men were denied permits.",
+    "petitioner": {
+      "name": "NY State Rifle & Pistol Association",
+      "argument": "The Second Amendment protects the right to carry firearms outside the home for self-defense. Requiring special justification violates this fundamental right."
+    },
+    "respondent": {
+      "name": "Keith Bruen, NY Superintendent of State Police",
+      "argument": "States have historically regulated public carry. The proper cause requirement allows carry for those with genuine need while protecting public safety."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "printz-v-us",
+    "name": "Printz v. United States",
+    "year": 1997,
+    "summary": "The Brady Act required local law enforcement to conduct background checks on handgun purchasers. Two sheriffs challenged this federal mandate.",
+    "petitioner": {
+      "name": "Jay Printz, Sheriff",
+      "argument": "The federal government cannot commandeer state officials to administer federal programs. This violates state sovereignty and the separation of powers."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Background checks are essential to the regulatory scheme. Congress can require state cooperation for effective gun control implementation."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2", "10"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "us-v-miller",
+    "name": "United States v. Miller",
+    "year": 1939,
+    "summary": "Two men were charged with transporting an unregistered short-barreled shotgun across state lines in violation of the National Firearms Act.",
+    "petitioner": {
+      "name": "United States",
+      "argument": "The National Firearms Act validly regulates dangerous weapons. The Second Amendment only protects weapons useful for militia service."
+    },
+    "respondent": {
+      "name": "Jack Miller",
+      "argument": "The Second Amendment protects the individual right to keep and bear arms. The government cannot require registration of common firearms."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "us-v-rahimi",
+    "name": "United States v. Rahimi",
+    "year": 2024,
+    "summary": "A man subject to a domestic violence restraining order was charged with possessing firearms. He challenged the federal law prohibiting gun possession by such individuals.",
+    "petitioner": {
+      "name": "United States",
+      "argument": "Disarming individuals who pose credible threats to others is consistent with historical tradition. Domestic abusers are not responsible gun owners."
+    },
+    "respondent": {
+      "name": "Zackey Rahimi",
+      "argument": "No founding-era law disarmed people based on civil restraining orders. The historical tradition does not support this categorical ban."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "staples-v-us",
+    "name": "Staples v. United States",
+    "year": 1994,
+    "summary": "A man was convicted for possessing an unregistered machine gun. His AR-15 had been modified to fire automatically, but he claimed he didn't know.",
+    "petitioner": {
+      "name": "Harold Staples III",
+      "argument": "Criminal liability for gun possession requires proof that the defendant knew the weapon's characteristics. Innocent gun owners shouldn't face felony charges."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Firearms are inherently dangerous. Gun owners should be held responsible for knowing the characteristics of their weapons."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["2", "5"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "caron-v-us",
+    "name": "Caron v. United States",
+    "year": 1998,
+    "summary": "A convicted felon possessed rifles and shotguns. State law allowed felons to possess some long guns but not handguns. Federal law banned all firearm possession by felons.",
+    "petitioner": {
+      "name": "Gerald Caron",
+      "argument": "When state law restores a felon's right to possess certain firearms, federal law should recognize that restoration. I lawfully possessed these guns under state law."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Federal law prohibits felons from possessing any firearms. Partial state restoration does not override the federal ban."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["2"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "perpich-v-dod",
+    "name": "Perpich v. Department of Defense",
+    "year": 1990,
+    "summary": "Minnesota's governor objected to National Guard troops being sent overseas for training without state consent. He challenged the Montgomery Amendment allowing this.",
+    "petitioner": {
+      "name": "Rudy Perpich, Governor of Minnesota",
+      "argument": "The militia clause reserves to states control over their National Guard for state purposes. Federal deployment without consent violates this principle."
+    },
+    "respondent": {
+      "name": "Department of Defense",
+      "argument": "Congress has plenary power over the armed forces. The National Guard in federal service is part of the federal military, not a state militia."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["2", "10"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "abramski-v-us",
+    "name": "Abramski v. United States",
+    "year": 2014,
+    "summary": "A man bought a gun for his uncle, who was legally allowed to own it. He falsely stated on the purchase form that he was the actual buyer.",
+    "petitioner": {
+      "name": "Bruce Abramski",
+      "argument": "The 'straw purchase' prohibition aims to keep guns from prohibited persons. Since my uncle could legally buy the gun, there was no harm or deception."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "The law requires dealers to know the actual buyer. False statements undermine the background check system regardless of the ultimate recipient's eligibility."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["2"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "garland-v-cargill",
+    "name": "Garland v. Cargill",
+    "year": 2024,
+    "summary": "After the Las Vegas massacre, ATF banned bump stocks by classifying them as machine guns. A gun shop owner challenged this rule.",
+    "petitioner": {
+      "name": "Merrick Garland, Attorney General",
+      "argument": "Bump stocks enable weapons to fire like machine guns. ATF reasonably interpreted the statute to cover devices achieving automatic fire."
+    },
+    "respondent": {
+      "name": "Michael Cargill",
+      "argument": "A bump stock does not change how the trigger functions. Each trigger pull fires one shot. ATF cannot rewrite the law through regulation."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["2"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "chavez-v-martinez",
+    "name": "Chavez v. Martinez",
+    "year": 2003,
+    "summary": "Police questioned a severely wounded suspect without Miranda warnings. His statements were never used at trial. He sued for civil rights violations.",
+    "petitioner": {
+      "name": "Ben Chavez, Police Sergeant",
+      "argument": "The Fifth Amendment is a trial right. Since the statements were never used in court, there was no constitutional violation, only aggressive questioning."
+    },
+    "respondent": {
+      "name": "Oliverio Martinez",
+      "argument": "Coercive interrogation itself violates due process. The Fifth Amendment protects against compelled self-incrimination at the moment of compulsion."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "malloy-v-hogan",
+    "name": "Malloy v. Hogan",
+    "year": 1964,
+    "summary": "A man on probation for gambling refused to answer questions about criminal activities, citing the Fifth Amendment. He was jailed for contempt.",
+    "petitioner": {
+      "name": "William Malloy",
+      "argument": "The Fifth Amendment privilege against self-incrimination applies to state proceedings through the Fourteenth Amendment. I cannot be jailed for invoking it."
+    },
+    "respondent": {
+      "name": "John Hogan, Connecticut Sheriff",
+      "argument": "The Fifth Amendment only limits federal proceedings. States can set their own rules for the privilege against self-incrimination."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "griffin-v-california",
+    "name": "Griffin v. California",
+    "year": 1965,
+    "summary": "A murder defendant did not testify. The prosecutor told jurors they could consider his silence as evidence of guilt. California law permitted this.",
+    "petitioner": {
+      "name": "Eddie Griffin",
+      "argument": "Allowing prosecutors to comment on a defendant's silence penalizes exercise of the Fifth Amendment right. This coerces defendants to testify."
+    },
+    "respondent": {
+      "name": "State of California",
+      "argument": "Jurors naturally draw inferences from silence. Prosecutors should be able to comment on evidence, including a defendant's failure to explain the evidence."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "benton-v-maryland",
+    "name": "Benton v. Maryland",
+    "year": 1969,
+    "summary": "A man was acquitted of larceny but convicted of burglary. When his conviction was overturned on other grounds, Maryland retried him on both charges.",
+    "petitioner": {
+      "name": "John Benton",
+      "argument": "Being retried for larceny after acquittal violates double jeopardy. The Fifth Amendment protection against double jeopardy must apply to states."
+    },
+    "respondent": {
+      "name": "State of Maryland",
+      "argument": "The double jeopardy clause binds only the federal government. States can establish their own protections against successive prosecutions."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5", "14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "blockburger-v-us",
+    "name": "Blockburger v. United States",
+    "year": 1932,
+    "summary": "A drug dealer was convicted separately for selling drugs and for selling drugs not in their original packaging. He claimed this was double jeopardy.",
+    "petitioner": {
+      "name": "Harry Blockburger",
+      "argument": "Multiple convictions arising from a single sale constitute double jeopardy. The government is punishing me twice for the same conduct."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Each statute requires proof of a different element. When crimes have different elements, separate prosecutions do not violate double jeopardy."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "heath-v-alabama",
+    "name": "Heath v. Alabama",
+    "year": 1985,
+    "summary": "A man hired killers in Georgia to murder his wife in Alabama. He pleaded guilty in Georgia, then Alabama prosecuted him for the same murder.",
+    "petitioner": {
+      "name": "Larry Heath",
+      "argument": "Being prosecuted twice for the same murder violates double jeopardy. A conviction in one state should bar prosecution in another."
+    },
+    "respondent": {
+      "name": "State of Alabama",
+      "argument": "Each state is a separate sovereign. The double jeopardy clause does not bar successive prosecutions by different sovereigns for the same act."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "kastigar-v-us",
+    "name": "Kastigar v. United States",
+    "year": 1972,
+    "summary": "Witnesses refused to testify before a grand jury despite being granted immunity from prosecution. They argued the immunity was insufficient protection.",
+    "petitioner": {
+      "name": "Charles Kastigar",
+      "argument": "Use immunity is not enough. Only transactional immunity—complete protection from prosecution—can replace the Fifth Amendment privilege."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Use immunity provides sufficient protection. It ensures testimony cannot be used against the witness, which is all the Fifth Amendment requires."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "schmerber-v-california",
+    "name": "Schmerber v. California",
+    "year": 1966,
+    "summary": "A suspected drunk driver was taken to a hospital after an accident. Police directed a doctor to draw his blood without consent for alcohol testing.",
+    "petitioner": {
+      "name": "Armando Schmerber",
+      "argument": "Forcing me to provide blood is compelled self-incrimination. The Fifth Amendment protects against being forced to provide evidence against oneself."
+    },
+    "respondent": {
+      "name": "State of California",
+      "argument": "The Fifth Amendment only covers testimonial evidence—communications. Physical evidence like blood does not implicate self-incrimination protections."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "pennsylvania-v-muniz",
+    "name": "Pennsylvania v. Muniz",
+    "year": 1990,
+    "summary": "A suspected drunk driver was filmed at the police station struggling with sobriety tests and unable to recall his sixth birthday. No Miranda warnings were given.",
+    "petitioner": {
+      "name": "Commonwealth of Pennsylvania",
+      "argument": "Physical observations and routine booking questions don't require Miranda warnings. Only explicit interrogation triggers the requirement."
+    },
+    "respondent": {
+      "name": "Inocencio Muniz",
+      "argument": "Questions designed to test mental faculties are interrogation. My responses were testimonial and should have been preceded by Miranda warnings."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "howes-v-fields",
+    "name": "Howes v. Fields",
+    "year": 2012,
+    "summary": "A prisoner was questioned about crimes committed before incarceration. He was told he could leave and return to his cell, but wasn't given Miranda warnings.",
+    "petitioner": {
+      "name": "Carol Howes, Warden",
+      "argument": "A prisoner questioned about outside crimes and told he's free to leave is not in custody for Miranda purposes. His liberty was not further restrained."
+    },
+    "respondent": {
+      "name": "Randall Fields",
+      "argument": "Prisoners are always in custody. Taking me from my cell for questioning by armed officers is inherently coercive and requires Miranda warnings."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "murr-v-wisconsin",
+    "name": "Murr v. Wisconsin",
+    "year": 2017,
+    "summary": "A family owned two adjacent lots. Regulations prevented selling or developing them separately. They claimed this was an unconstitutional taking.",
+    "petitioner": {
+      "name": "Joseph Murr and family",
+      "argument": "Treating our two legally distinct lots as one effectively takes property without compensation. Each lot should be evaluated independently."
+    },
+    "respondent": {
+      "name": "State of Wisconsin",
+      "argument": "Courts should look at the property as a whole, including adjacent parcels under common ownership. The family retains substantial value in the combined lots."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "cedar-point-v-hassid",
+    "name": "Cedar Point Nursery v. Hassid",
+    "year": 2021,
+    "summary": "California regulations allowed union organizers onto agricultural employers' property for three hours daily during organizing campaigns. A nursery challenged this.",
+    "petitioner": {
+      "name": "Cedar Point Nursery",
+      "argument": "Forcing us to allow strangers onto our property is a per se taking. The government cannot grant third parties access to private property without compensation."
+    },
+    "respondent": {
+      "name": "Victoria Hassid, Agricultural Labor Relations Board",
+      "argument": "This is a reasonable regulation, not a taking. Limited access for union organizing serves important state interests and doesn't require compensation."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "lucas-v-sc-coastal",
+    "name": "Lucas v. South Carolina Coastal Council",
+    "year": 1992,
+    "summary": "A developer bought beachfront lots to build homes. South Carolina then banned construction to protect the coastline, destroying the lots' value.",
+    "petitioner": {
+      "name": "David Lucas",
+      "argument": "Regulations that eliminate all economic value are takings requiring compensation. I bought land to build houses and now can build nothing."
+    },
+    "respondent": {
+      "name": "South Carolina Coastal Council",
+      "argument": "Environmental regulations do not require compensation. The state can protect its coastline without paying every affected landowner."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "dolan-v-city-tigard",
+    "name": "Dolan v. City of Tigard",
+    "year": 1994,
+    "summary": "A store owner wanted to expand her business. The city conditioned approval on dedicating land for a bike path and greenway. She claimed this was extortion.",
+    "petitioner": {
+      "name": "Florence Dolan",
+      "argument": "The city's demands are not proportional to my expansion's impact. Conditioning permits on property dedications is an unconstitutional taking."
+    },
+    "respondent": {
+      "name": "City of Tigard",
+      "argument": "The conditions address increased traffic and drainage from the expansion. Cities can require developers to mitigate their projects' impacts."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["5"],
+    "amendmentStance": "expand"
   }
 ]
