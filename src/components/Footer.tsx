@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="border-t border-slate-200 py-6 dark:border-slate-700">
       <div className="mx-auto max-w-4xl px-4 text-center">
         <p className="text-sm text-slate-400 dark:text-slate-500">
-          © 2025 Adam Fletcher
+          © 2026 Adam Fletcher
         </p>
         <p className="mt-2 text-sm text-slate-400 dark:text-slate-500">
           Got feedback?{" "}
