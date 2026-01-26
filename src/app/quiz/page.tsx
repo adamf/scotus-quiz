@@ -15,17 +15,23 @@ import {
 import casesData from "@/data/cases.json";
 import ProgressBar from "@/components/ProgressBar";
 import CaseCard from "@/components/CaseCard";
+import AnswerFeedback from "@/components/AnswerFeedback";
+import QuizStats from "@/components/QuizStats";
 
 const TOTAL_QUESTIONS = 20;
 const allCases = casesData as Case[];
 
-function getInitialState(): {
+interface QuizPageState {
   cases: Case[];
   currentQuestion: number;
   answers: Answer[];
   showResume: boolean;
   savedState: StoredQuizState | null;
-} {
+  showFeedback: boolean;
+  lastAnswer: { caseData: Case; userChoice: "petitioner" | "respondent" } | null;
+}
+
+function getInitialState(): QuizPageState {
   if (typeof window === "undefined") {
     return {
       cases: [],
@@ -33,6 +39,8 @@ function getInitialState(): {
       answers: [],
       showResume: false,
       savedState: null,
+      showFeedback: false,
+      lastAnswer: null,
     };
   }
 
@@ -44,6 +52,8 @@ function getInitialState(): {
       answers: [],
       showResume: true,
       savedState: stored,
+      showFeedback: false,
+      lastAnswer: null,
     };
   }
 
@@ -55,6 +65,8 @@ function getInitialState(): {
     answers: [],
     showResume: false,
     savedState: null,
+    showFeedback: false,
+    lastAnswer: null,
   };
 }
 
@@ -62,7 +74,15 @@ export default function QuizPage() {
   const router = useRouter();
   const [state, setState] = useState(getInitialState);
 
-  const { cases, currentQuestion, answers, showResume, savedState } = state;
+  const {
+    cases,
+    currentQuestion,
+    answers,
+    showResume,
+    savedState,
+    showFeedback,
+    lastAnswer,
+  } = state;
 
   const startNewQuiz = useCallback(() => {
     clearQuizState();
@@ -73,6 +93,8 @@ export default function QuizPage() {
       answers: [],
       showResume: false,
       savedState: null,
+      showFeedback: false,
+      lastAnswer: null,
     });
   }, []);
 
@@ -87,6 +109,8 @@ export default function QuizPage() {
         answers: savedState.answers,
         showResume: false,
         savedState: null,
+        showFeedback: false,
+        lastAnswer: null,
       });
     } else {
       clearQuizState();
@@ -97,6 +121,8 @@ export default function QuizPage() {
         answers: [],
         showResume: false,
         savedState: null,
+        showFeedback: false,
+        lastAnswer: null,
       });
     }
   }, [savedState]);
@@ -111,7 +137,9 @@ export default function QuizPage() {
 
       const newAnswers = [...answers, newAnswer];
 
+      // Save state and show feedback
       if (currentQuestion + 1 >= TOTAL_QUESTIONS) {
+        // Last question - save results for results page
         if (typeof window !== "undefined") {
           sessionStorage.setItem(
             "quiz-results",
@@ -122,19 +150,34 @@ export default function QuizPage() {
           );
         }
         clearQuizState();
-        router.push("/results");
       } else {
-        const nextQuestion = currentQuestion + 1;
-        saveQuizState(nextQuestion, newAnswers, cases);
-        setState((prev) => ({
-          ...prev,
-          currentQuestion: nextQuestion,
-          answers: newAnswers,
-        }));
+        // Save progress for next question
+        saveQuizState(currentQuestion + 1, newAnswers, cases);
       }
+
+      // Show feedback before moving to next question or results
+      setState((prev) => ({
+        ...prev,
+        answers: newAnswers,
+        showFeedback: true,
+        lastAnswer: { caseData: currentCase, userChoice: choice },
+      }));
     },
-    [cases, currentQuestion, answers, router]
+    [cases, currentQuestion, answers]
   );
+
+  const handleContinue = useCallback(() => {
+    if (currentQuestion + 1 >= TOTAL_QUESTIONS) {
+      router.push("/results");
+    } else {
+      setState((prev) => ({
+        ...prev,
+        currentQuestion: prev.currentQuestion + 1,
+        showFeedback: false,
+        lastAnswer: null,
+      }));
+    }
+  }, [currentQuestion, router]);
 
   if (showResume && savedState) {
     return (
@@ -196,11 +239,30 @@ export default function QuizPage() {
           </button>
         </div>
 
-        <div className="mb-8">
-          <ProgressBar current={currentQuestion + 1} total={TOTAL_QUESTIONS} />
+        <div className="mb-4">
+          <ProgressBar
+            current={showFeedback ? currentQuestion + 1 : currentQuestion + 1}
+            total={TOTAL_QUESTIONS}
+          />
         </div>
 
-        <CaseCard caseData={currentCase} onChoose={handleChoice} />
+        {answers.length > 0 && (
+          <div className="mb-6">
+            <QuizStats cases={cases} answers={answers} />
+          </div>
+        )}
+
+        <div className="flex justify-center">
+          {showFeedback && lastAnswer ? (
+            <AnswerFeedback
+              caseData={lastAnswer.caseData}
+              userChoice={lastAnswer.userChoice}
+              onContinue={handleContinue}
+            />
+          ) : (
+            <CaseCard caseData={currentCase} onChoose={handleChoice} />
+          )}
+        </div>
       </div>
     </div>
   );
