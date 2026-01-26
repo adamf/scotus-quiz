@@ -2310,5 +2310,413 @@
     "actualWinner": "petitioner",
     "amendments": ["5"],
     "amendmentStance": "expand"
+  },
+  {
+    "id": "bivens-v-six-agents",
+    "name": "Bivens v. Six Unknown Named Agents",
+    "year": 1971,
+    "summary": "Federal narcotics agents entered a man's home without a warrant, searched it, and arrested him. He sued the agents personally for violating his Fourth Amendment rights.",
+    "petitioner": {
+      "name": "Webster Bivens",
+      "argument": "The Constitution itself provides a remedy for its violation. Victims of federal agents' misconduct must be able to sue them directly for damages."
+    },
+    "respondent": {
+      "name": "Six Unknown Named Agents of the FBI",
+      "argument": "There is no federal statute authorizing such lawsuits. Courts should not create new causes of action; that is Congress's role."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "egbert-v-boule",
+    "name": "Egbert v. Boule",
+    "year": 2022,
+    "summary": "A Border Patrol agent allegedly assaulted an inn owner and retaliated when he complained. The owner sued the agent under Bivens for Fourth Amendment and First Amendment violations.",
+    "petitioner": {
+      "name": "Erik Egbert, Border Patrol Agent",
+      "argument": "Bivens should not extend to new contexts. National security and border protection require judicial restraint in creating remedies against federal agents."
+    },
+    "respondent": {
+      "name": "Robert Boule",
+      "argument": "Bivens provides the only remedy for federal agents who violate constitutional rights. Without it, agents can abuse citizens with impunity."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4", "1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "hernandez-v-mesa",
+    "name": "Hernandez v. Mesa",
+    "year": 2020,
+    "summary": "A Border Patrol agent in Texas shot and killed a Mexican teenager standing across the border in Mexico. The boy's parents sued under Bivens.",
+    "petitioner": {
+      "name": "Jesus Hernandez (father)",
+      "argument": "The agent violated my son's constitutional rights by using excessive force. Bivens should provide a remedy regardless of where the victim stood."
+    },
+    "respondent": {
+      "name": "Jesus Mesa Jr., Border Patrol Agent",
+      "argument": "Extending Bivens to cross-border shootings would interfere with foreign relations and national security. This is a new context requiring congressional action."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4", "5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "ziglar-v-abbasi",
+    "name": "Ziglar v. Abbasi",
+    "year": 2017,
+    "summary": "After 9/11, the government detained hundreds of Muslim and Arab men under harsh conditions. Detainees sued federal officials for constitutional violations.",
+    "petitioner": {
+      "name": "James Ziglar and other officials",
+      "argument": "Bivens should not extend to challenges of high-level executive policy. National security decisions require deference, not judicial second-guessing."
+    },
+    "respondent": {
+      "name": "Ahmer Abbasi and other detainees",
+      "argument": "We were held in abusive conditions based on race and religion. The Constitution must provide a remedy for such serious violations."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4", "5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "harlow-v-fitzgerald",
+    "name": "Harlow v. Fitzgerald",
+    "year": 1982,
+    "summary": "A Pentagon whistleblower was fired after testifying before Congress. He sued presidential aides who allegedly orchestrated his dismissal.",
+    "petitioner": {
+      "name": "Bryce Harlow and other aides",
+      "argument": "Government officials need qualified immunity to perform their duties without fear of personal liability for good-faith decisions."
+    },
+    "respondent": {
+      "name": "A. Ernest Fitzgerald",
+      "argument": "Officials who violate clearly established constitutional rights should be personally liable. Immunity should not protect knowing violations."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["1"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "pearson-v-callahan",
+    "name": "Pearson v. Callahan",
+    "year": 2009,
+    "summary": "Police entered a home based on consent from an informant who was inside. The homeowner sued, but officers claimed qualified immunity.",
+    "petitioner": {
+      "name": "Officer Pearson and other officers",
+      "argument": "Courts should have flexibility in qualified immunity cases. We shouldn't be forced to decide constitutional questions when immunity clearly applies."
+    },
+    "respondent": {
+      "name": "Afton Callahan",
+      "argument": "Courts should first determine if rights were violated before granting immunity. Otherwise, constitutional law will never develop."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "saucier-v-katz",
+    "name": "Saucier v. Katz",
+    "year": 2001,
+    "summary": "A military police officer roughly removed a protester near the Vice President. The protester sued for excessive force; the officer claimed qualified immunity.",
+    "petitioner": {
+      "name": "Donald Saucier, Military Police Officer",
+      "argument": "I acted reasonably to protect the Vice President. Even if force was excessive, I'm entitled to immunity because the law wasn't clearly established."
+    },
+    "respondent": {
+      "name": "Elliot Katz",
+      "argument": "The officer used unnecessary force. Qualified immunity should not protect officers who use excessive force against peaceful protesters."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "hope-v-pelzer",
+    "name": "Hope v. Pelzer",
+    "year": 2002,
+    "summary": "Prison guards handcuffed an inmate to a hitching post in the hot sun for hours without water or bathroom breaks. He sued; guards claimed qualified immunity.",
+    "petitioner": {
+      "name": "Larry Hope, prisoner",
+      "argument": "Being tied to a post in the sun for hours is obviously cruel and unusual punishment. Guards don't need a prior case with identical facts to know this."
+    },
+    "respondent": {
+      "name": "Prison guards Pelzer et al.",
+      "argument": "No court had specifically ruled that hitching posts violate the Constitution. Without a prior case on point, we had qualified immunity."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "taylor-v-riojas",
+    "name": "Taylor v. Riojas",
+    "year": 2020,
+    "summary": "Prison officials confined an inmate in cells covered with feces and without a toilet for days. The Fifth Circuit granted qualified immunity because no prior case was identical.",
+    "petitioner": {
+      "name": "Trent Taylor, prisoner",
+      "argument": "No reasonable officer could think confining someone in feces-covered cells is constitutional. Qualified immunity shouldn't require identical prior cases."
+    },
+    "respondent": {
+      "name": "Prison officers Riojas et al.",
+      "argument": "Without a prior case establishing that these specific conditions violate the Constitution, we are entitled to qualified immunity."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["8"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "kisela-v-hughes",
+    "name": "Kisela v. Hughes",
+    "year": 2018,
+    "summary": "A police officer shot a woman holding a kitchen knife near another person. The woman wasn't threatening police. She sued; the officer claimed qualified immunity.",
+    "petitioner": {
+      "name": "Andrew Kisela, police officer",
+      "argument": "I made a split-second decision to protect someone I believed was in danger. No prior case clearly established this was unconstitutional."
+    },
+    "respondent": {
+      "name": "Amy Hughes",
+      "argument": "I was standing calmly with a knife and posed no immediate threat. Shooting me without warning was clearly excessive force."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "mullenix-v-luna",
+    "name": "Mullenix v. Luna",
+    "year": 2015,
+    "summary": "A state trooper shot at a fleeing car from an overpass, killing the driver. Police had spike strips deployed ahead. The family sued for excessive force.",
+    "petitioner": {
+      "name": "Trooper Chadrin Mullenix",
+      "argument": "I was trying to stop a dangerous high-speed chase. No case clearly established that shooting was unreasonable when spike strips were already deployed."
+    },
+    "respondent": {
+      "name": "Beatrice Luna, mother of deceased",
+      "argument": "Shooting from an overpass at a moving car was reckless and unnecessary. The spike strips would have stopped him safely."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "monroe-v-pape",
+    "name": "Monroe v. Pape",
+    "year": 1961,
+    "summary": "Chicago police broke into a family's home without a warrant, ransacked it, and detained the father without charges. The family sued under Section 1983.",
+    "petitioner": {
+      "name": "James Monroe and family",
+      "argument": "Section 1983 allows victims of unconstitutional actions by state officials to sue in federal court. These officers violated our Fourth Amendment rights."
+    },
+    "respondent": {
+      "name": "Detective Frank Pape and other officers",
+      "argument": "Section 1983 only applies when officials act under color of valid state law. Our actions were unauthorized, so we acted outside state law."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "monell-v-nyc",
+    "name": "Monell v. Department of Social Services of NYC",
+    "year": 1978,
+    "summary": "Female employees were forced to take unpaid maternity leave before medically necessary. They sued New York City under Section 1983.",
+    "petitioner": {
+      "name": "Employees including Jane Monell",
+      "argument": "Municipalities can be sued under Section 1983 when their official policies violate constitutional rights. The city's policy was unconstitutional."
+    },
+    "respondent": {
+      "name": "NYC Department of Social Services",
+      "argument": "Cities cannot be sued under Section 1983. Congress intended to protect only against individual officials, not government entities."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "will-v-michigan",
+    "name": "Will v. Michigan Department of State Police",
+    "year": 1989,
+    "summary": "An employee sued the Michigan State Police and its director for discrimination under Section 1983, seeking damages from the state.",
+    "petitioner": {
+      "name": "Ray Will",
+      "argument": "Section 1983 should allow suits against states and state officials for constitutional violations. States should not be immune from accountability."
+    },
+    "respondent": {
+      "name": "Michigan Department of State Police",
+      "argument": "States are not 'persons' under Section 1983. The Eleventh Amendment protects states from being sued in federal court without consent."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "tennessee-v-garner",
+    "name": "Tennessee v. Garner",
+    "year": 1985,
+    "summary": "A police officer shot and killed an unarmed teenager fleeing from a burglary. Tennessee law allowed deadly force against any fleeing suspect.",
+    "petitioner": {
+      "name": "State of Tennessee",
+      "argument": "States can authorize police to use deadly force to prevent escape. This has been the common law rule for centuries."
+    },
+    "respondent": {
+      "name": "Cleamtee Garner, father of deceased",
+      "argument": "Killing an unarmed, non-dangerous fleeing suspect is unreasonable seizure under the Fourth Amendment. Deadly force should be a last resort."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "graham-v-connor",
+    "name": "Graham v. Connor",
+    "year": 1989,
+    "summary": "A diabetic man was treated roughly by police during what they thought was a robbery in progress. He sued, claiming excessive force.",
+    "petitioner": {
+      "name": "Dethorne Graham",
+      "argument": "Police used excessive force when they ignored my medical emergency. The Constitution protects against unreasonable force by officers."
+    },
+    "respondent": {
+      "name": "Officer Connor and other officers",
+      "argument": "We acted reasonably based on what we knew at the time. Officers should be judged by what they observed, not hindsight."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "seminole-tribe-v-florida",
+    "name": "Seminole Tribe v. Florida",
+    "year": 1996,
+    "summary": "Congress authorized Indian tribes to sue states that refused to negotiate gaming compacts. Florida claimed sovereign immunity from the suit.",
+    "petitioner": {
+      "name": "Seminole Tribe of Florida",
+      "argument": "Congress has power under the Indian Commerce Clause to abrogate state sovereign immunity. The law clearly authorizes this lawsuit."
+    },
+    "respondent": {
+      "name": "State of Florida",
+      "argument": "The Eleventh Amendment protects states from being sued in federal court. Even Congress cannot force states to submit to federal lawsuits."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["10"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "alden-v-maine",
+    "name": "Alden v. Maine",
+    "year": 1999,
+    "summary": "State probation officers sued Maine for violating federal overtime laws. After federal courts dismissed on immunity grounds, they sued in state court.",
+    "petitioner": {
+      "name": "John Alden and other officers",
+      "argument": "States should not escape federal labor law. If we can't sue in federal court, we must be able to sue in state court."
+    },
+    "respondent": {
+      "name": "State of Maine",
+      "argument": "Sovereign immunity predates the Constitution. States cannot be sued without their consent in their own courts or federal courts."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["10"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "feres-v-us",
+    "name": "Feres v. United States",
+    "year": 1950,
+    "summary": "Servicemembers and their families sued the government for negligence that caused injuries and death during military service under the Federal Tort Claims Act.",
+    "petitioner": {
+      "name": "Executrix of Feres and other plaintiffs",
+      "argument": "The Federal Tort Claims Act waives sovereign immunity for government negligence. Military personnel deserve the same remedies as civilians."
+    },
+    "respondent": {
+      "name": "United States",
+      "argument": "Military discipline and decision-making would be undermined by allowing service members to sue over incidents arising from service."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["5"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "ex-parte-young",
+    "name": "Ex parte Young",
+    "year": 1908,
+    "summary": "Railroads sought to enjoin Minnesota's attorney general from enforcing allegedly unconstitutional railroad rates. Minnesota claimed sovereign immunity.",
+    "petitioner": {
+      "name": "Railroads",
+      "argument": "State officials can be sued to stop ongoing constitutional violations. Sovereign immunity should not shield unconstitutional enforcement."
+    },
+    "respondent": {
+      "name": "Edward Young, Minnesota Attorney General",
+      "argument": "Suing the attorney general is the same as suing the state. The Eleventh Amendment bars this action."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "hafer-v-melo",
+    "name": "Hafer v. Melo",
+    "year": 1991,
+    "summary": "A state auditor fired employees for political reasons. They sued her personally under Section 1983. She claimed immunity as a state official.",
+    "petitioner": {
+      "name": "Barbara Hafer, State Auditor",
+      "argument": "I am a state official acting in my official capacity. Suing me is really suing the state, which has sovereign immunity."
+    },
+    "respondent": {
+      "name": "Fired employees including Melo",
+      "argument": "State officials can be sued in their personal capacity for constitutional violations. Personal capacity suits don't implicate state immunity."
+    },
+    "actualWinner": "respondent",
+    "amendments": ["1"],
+    "amendmentStance": "expand"
+  },
+  {
+    "id": "anderson-v-creighton",
+    "name": "Anderson v. Creighton",
+    "year": 1987,
+    "summary": "FBI agents conducted a warrantless search of a home looking for a bank robbery suspect. The family sued; agents claimed qualified immunity.",
+    "petitioner": {
+      "name": "FBI Agent Anderson",
+      "argument": "We had reason to believe the suspect was inside. Qualified immunity should protect officers acting in good faith with arguable probable cause."
+    },
+    "respondent": {
+      "name": "The Creighton family",
+      "argument": "The agents had no warrant or valid reason to search our home. The Fourth Amendment's requirements were clearly established."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["4"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "pierson-v-ray",
+    "name": "Pierson v. Ray",
+    "year": 1967,
+    "summary": "Freedom Riders were arrested for using a whites-only bus station. They sued the police and judge. Defendants claimed immunity.",
+    "petitioner": {
+      "name": "Chief of Police Pierson and Judge Spencer",
+      "argument": "Police and judges need immunity to do their jobs. We enforced laws that existed at the time without fear of being sued."
+    },
+    "respondent": {
+      "name": "Rev. Robert Pierson and other Freedom Riders",
+      "argument": "Officials who enforce unconstitutional segregation laws should be accountable. We were arrested for exercising constitutional rights."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["14"],
+    "amendmentStance": "limit"
+  },
+  {
+    "id": "mcculoch-v-maryland",
+    "name": "McCulloch v. Maryland",
+    "year": 1819,
+    "summary": "Maryland taxed the Bank of the United States. The bank's cashier refused to pay. Maryland sued to collect the tax.",
+    "petitioner": {
+      "name": "James McCulloch, bank cashier",
+      "argument": "Congress has power to establish a national bank under the Necessary and Proper Clause. States cannot tax federal institutions."
+    },
+    "respondent": {
+      "name": "State of Maryland",
+      "argument": "The Constitution doesn't mention banks. States retain sovereign power to tax institutions within their borders."
+    },
+    "actualWinner": "petitioner",
+    "amendments": ["10"],
+    "amendmentStance": "limit"
   }
 ]
