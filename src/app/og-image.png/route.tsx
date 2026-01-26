@@ -2,14 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
-export const alt = "Supreme Court Quiz - How Would You Have Decided?";
-export const size = {
-  width: 1200,
-  height: 630,
-};
-export const contentType = "image/png";
-
-export default async function Image() {
+export async function GET() {
   return new ImageResponse(
     (
       <div
@@ -70,42 +63,39 @@ export default async function Image() {
           </div>
 
           {/* Title */}
-          <h1
+          <div
             style={{
               fontSize: 72,
               fontWeight: 700,
               color: "#ffffff",
-              margin: 0,
               marginBottom: 16,
               lineHeight: 1.1,
             }}
           >
             Supreme Court Quiz
-          </h1>
+          </div>
 
           {/* Subtitle */}
-          <p
+          <div
             style={{
               fontSize: 36,
               color: "#94a3b8",
-              margin: 0,
               marginBottom: 32,
             }}
           >
             How Would You Have Decided?
-          </p>
+          </div>
 
           {/* Description */}
-          <p
+          <div
             style={{
               fontSize: 24,
               color: "#64748b",
-              margin: 0,
               marginBottom: 40,
             }}
           >
             Test your judicial reasoning on 160+ landmark cases
-          </p>
+          </div>
 
           {/* CTA Button */}
           <div
@@ -139,7 +129,8 @@ export default async function Image() {
       </div>
     ),
     {
-      ...size,
+      width: 1200,
+      height: 630,
     }
   );
 }

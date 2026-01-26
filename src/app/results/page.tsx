@@ -27,12 +27,14 @@ export async function generateMetadata({
       description:
         "See how your judicial philosophy compares to the Supreme Court.",
       type: "website",
+      images: ["/og-image.png"],
     },
     twitter: {
       card: "summary_large_image",
       title: "Supreme Court Quiz Results",
       description:
         "See how your judicial philosophy compares to the Supreme Court.",
+      images: ["/og-image.png"],
     },
   };
 
@@ -77,11 +79,13 @@ export async function generateMetadata({
       title,
       description,
       type: "website",
+      images: ["/og-image.png"],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: ["/og-image.png"],
     },
   };
 }
