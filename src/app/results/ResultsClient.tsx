@@ -7,11 +7,13 @@ import { Case, Answer, QuizResults } from "@/lib/types";
 import { calculateResults, restoreCasesFromIds } from "@/lib/quiz";
 import { decodeAnswers } from "@/lib/sharing";
 import casesData from "@/data/cases.json";
+import { enrichCasesWithJusticeVotes } from "@/lib/justices";
 import AmendmentChart from "@/components/AmendmentChart";
 import CaseBreakdown from "@/components/CaseBreakdown";
 import ShareButtons from "@/components/ShareButtons";
+import JusticeMatch from "@/components/JusticeMatch";
 
-const allCases = casesData as Case[];
+const allCases = enrichCasesWithJusticeVotes(casesData as Case[]);
 
 interface StoredResults {
   cases: Case[];
@@ -140,6 +142,13 @@ function ResultsContent({ encodedParam }: ResultsClientProps) {
             </div>
           </div>
         </div>
+
+        {/* Justice Match */}
+        {results.justiceMatches.length > 0 && (
+          <div className="mb-8">
+            <JusticeMatch matches={results.justiceMatches} isFromUrl={isFromUrl} />
+          </div>
+        )}
 
         {/* Share Buttons */}
         <div className="mb-8">

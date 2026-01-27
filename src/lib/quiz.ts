@@ -1,4 +1,4 @@
-import { Case, Answer, AmendmentResult, QuizResults, CaseResult } from "./types";
+import { Case, Answer, AmendmentResult, QuizResults, CaseResult, JusticeMatch } from "./types";
 import { getAmendmentName } from "./amendments";
 
 export function shuffleArray<T>(array: T[]): T[] {
@@ -90,11 +90,41 @@ export function calculateResults(
     }))
     .sort((a, b) => b.totalCases - a.totalCases);
 
+  // Calculate justice matches
+  const justiceAgreements = new Map<string, { agreed: number; total: number }>();
+
+  for (const answer of answers) {
+    const caseData = cases.find((c) => c.id === answer.caseId);
+    if (!caseData?.justiceVotes) continue;
+
+    for (const [justice, vote] of Object.entries(caseData.justiceVotes)) {
+      if (!justiceAgreements.has(justice)) {
+        justiceAgreements.set(justice, { agreed: 0, total: 0 });
+      }
+      const stats = justiceAgreements.get(justice)!;
+      stats.total++;
+      if (vote === answer.userChoice) {
+        stats.agreed++;
+      }
+    }
+  }
+
+  const justiceMatches: JusticeMatch[] = Array.from(justiceAgreements.entries())
+    .map(([name, stats]) => ({
+      name,
+      agreementCount: stats.agreed,
+      totalCases: stats.total,
+      agreementPercent: stats.total > 0 ? (stats.agreed / stats.total) * 100 : 0,
+    }))
+    .filter((j) => j.totalCases >= 3) // Only include justices with enough data points
+    .sort((a, b) => b.agreementPercent - a.agreementPercent);
+
   return {
     amendments,
     overallAgreement:
       answers.length > 0 ? (totalAgreed / answers.length) * 100 : 0,
     caseBreakdown,
+    justiceMatches,
   };
 }
 

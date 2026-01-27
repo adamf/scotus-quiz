@@ -3,6 +3,10 @@ export interface CaseParty {
   argument: string;
 }
 
+export interface JusticeVotes {
+  [justiceName: string]: "petitioner" | "respondent";
+}
+
 export interface Case {
   id: string;
   name: string;
@@ -13,6 +17,7 @@ export interface Case {
   actualWinner: "petitioner" | "respondent";
   amendments: string[];
   amendmentStance: "expand" | "limit";
+  justiceVotes?: JusticeVotes;
 }
 
 export interface Answer {
@@ -41,8 +46,16 @@ export interface CaseResult {
   agreedWithCourt: boolean;
 }
 
+export interface JusticeMatch {
+  name: string;
+  agreementCount: number;
+  totalCases: number;
+  agreementPercent: number;
+}
+
 export interface QuizResults {
   amendments: AmendmentResult[];
   overallAgreement: number;
   caseBreakdown: CaseResult[];
+  justiceMatches: JusticeMatch[];
 }

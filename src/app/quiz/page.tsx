@@ -13,13 +13,14 @@ import {
   StoredQuizState,
 } from "@/lib/quiz";
 import casesData from "@/data/cases.json";
+import { enrichCasesWithJusticeVotes } from "@/lib/justices";
 import ProgressBar from "@/components/ProgressBar";
 import CaseCard from "@/components/CaseCard";
 import AnswerFeedback from "@/components/AnswerFeedback";
 import QuizStats from "@/components/QuizStats";
 
 const TOTAL_QUESTIONS = 20;
-const allCases = casesData as Case[];
+const allCases = enrichCasesWithJusticeVotes(casesData as Case[]);
 
 interface QuizPageState {
   cases: Case[];
